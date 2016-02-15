@@ -6,6 +6,9 @@ Welcome to the bounswe2016group5 wiki!
 ## CmpE 352 Meeting Notes
 * [Meeting-1-(15.02.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(15.02.2016))
 
+# Weekly Improvements
+* Week 1
+
 # Group Members
 
 * [Atakan Guney](https://github.com/bounswe/bounswe2016group5/wiki/Atakan-G%C3%BCney)
