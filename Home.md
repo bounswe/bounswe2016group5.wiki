@@ -11,7 +11,7 @@ Welcome to the bounswe2016group5 wiki!
 * Atakan Güney
 * Buğra Çil
 * Burak Suyunu
-* Kerim Gökarslarn
+* [Kerim Gökarslan](https://github.com/bounswe/bounswe2016group5/wiki/Kerim-G%C3%B6karslan)
 * Sevda Çopur
 * Umut Dabağer
 * Özer Biber
