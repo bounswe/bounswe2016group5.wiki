@@ -1,2 +1,0 @@
-Kerim Gökarslarn
-Kerim Gökarslarn
