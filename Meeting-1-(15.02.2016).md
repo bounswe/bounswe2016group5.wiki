@@ -1,3 +1,5 @@
+# General Information
+
 * **Date:** 15.02.2016
 * **Location:** Coffe Land
 * **Time:** 17.20 - ??
@@ -35,4 +37,4 @@
 * Every group member will create its own wiki profile.
 * Decided to create a folder on Google Drive for large sized file sharing.
   * Kerim will create it.
-
+* Everyone will study more on GitHub systems.
