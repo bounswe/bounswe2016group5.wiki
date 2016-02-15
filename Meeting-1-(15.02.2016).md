@@ -5,36 +5,36 @@
 * **Time:** 17:20 - 18:20
 * **Topic:** General Meeting
 * **Attendees:**
-  * Atakan Guney
+  * Atakan Güney
   * Buğra Çil
   * Burak Suyunu
-  * Kerim Gökarslarn
+  * Kerim Gökarslan
   * Sevda Çopur
   * Umut Dabağer
   * Özer Biber
 
 # Before Meeting
 
-* We created a Whatsapp Group.
-* We introduced ourselves on Piazza
+* A Whatsapp Group was created. 
+* We have introduced ourselves on Piazza
 
 # Minutes of Meeting
 
 ## Topic 1: Meeting
-* Everyone introduced himself/herself.
-* Decleration of capabilities.
-* Made possible work plan.
-* Argued about issue and versioning system.
+* Everyone has introduced himself/herself.
+* Personal capabilities were declared.
+* Possible work distribution was planned.
+* We have argued about issue and versioning system.
 
 ## Topic 2: Arrangement of Meeting Time
-* Everyone shared its course schedule.
-* We decided to meet regularly on Wednesday at 18:00.
+* Everyone has shared its course schedule.
+* We have decided to meet regularly on Wednesday at 18:00.
 
 ## Topic 3: Creation of Wiki Page
-* We desiged our Github page.
+* We have designed our Github page.
 
 ## Topic 4: What to Do Next
 * Every group member will create its own wiki profile.
-* Decided to create a folder on Google Drive for large sized file sharing.
+* A folder on Google Drive will be created for large sized file sharing.
   * Kerim will create it.
 * Everyone will study more on GitHub systems.
