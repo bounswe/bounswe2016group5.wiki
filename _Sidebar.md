@@ -8,9 +8,9 @@ Welcome to the bounswe2016group5 wiki!
 
 # Group Members
 
-* Atakan Güney
+* [Atakan Guney](https://github.com/bounswe/bounswe2016group5/wiki/Atakan-G%C3%BCney)
 * Buğra Çil
-* Burak Suyunu
+* [Burak Suyunu](https://github.com/bounswe/bounswe2016group5/wiki/Burak-Suyunu)
 * Kerim Gökarslarn
 * Sevda Çopur
 * Umut Dabağer
