@@ -2,7 +2,7 @@
 
 * **Date:** 15.02.2016
 * **Location:** Coffe Land
-* **Time:** 17.20 - ??
+* **Time:** 17:20 - 18:20
 * **Topic:** General Meeting
 * **Attendees:**
   * Atakan Guney
