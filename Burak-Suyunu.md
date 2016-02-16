@@ -1,2 +1,1 @@
-Burak Suyunu
-Burak Suyunu
+![Burak Suyunu](http://i1027.photobucket.com/albums/y338/suyunu/burak_zpsd2gs9rcm.jpg)
