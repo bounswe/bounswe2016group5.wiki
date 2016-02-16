@@ -6,6 +6,6 @@ I'm a junior Computer Engineering student in Bogazici University.
 
 I really like coding and learning new algorithms. I like coding in C/C++ and also I know Java, C# and Python at good level.
 
-I love listening cello and flute. I hope one day I will play them.
+I ski over 10 years. I love listening cello and flute. 
 
-buraksuyunu@gmail.com
+Contact: buraksuyunu@gmail.com
