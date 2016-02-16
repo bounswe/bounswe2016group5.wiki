@@ -1,6 +1,3 @@
-Welcome to the bounswe2016group5 wiki!
-
-
 # Meeting Notes
 
 ## CmpE 352 Meeting Notes
