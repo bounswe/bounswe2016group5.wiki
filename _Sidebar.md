@@ -15,3 +15,7 @@
 * [Sevda Çopur](https://github.com/bounswe/bounswe2016group5/wiki/Sevda-%C3%87opur)
 * [Umut M. Dabager](https://github.com/bounswe/bounswe2016group5/wiki/Umut-M.-Dabager)
 * Özer Biber
+
+# Documentation
+
+*[About Versioning System and Git](https://github.com/bounswe/bounswe2016group5/wiki/About-Versioning-System-and-Git)
