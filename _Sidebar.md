@@ -9,7 +9,7 @@
 # Group Members
 
 * [Atakan Guney](https://github.com/bounswe/bounswe2016group5/wiki/Atakan-G%C3%BCney)
-* Buğra Çil
+* [Buğra Çil](https://github.com/bounswe/bounswe2016group5/wiki/Bu%C4%9Fra-%C3%87il)
 * [Burak Suyunu](https://github.com/bounswe/bounswe2016group5/wiki/Burak-Suyunu)
 * [Kerim Gökarslan](https://github.com/bounswe/bounswe2016group5/wiki/Kerim-G%C3%B6karslan)
 * [Sevda Çopur](https://github.com/bounswe/bounswe2016group5/wiki/Sevda-%C3%87opur)
