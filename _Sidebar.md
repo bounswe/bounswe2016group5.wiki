@@ -18,4 +18,4 @@
 
 # Documentation
 
-*[About Versioning System and Git](https://github.com/bounswe/bounswe2016group5/wiki/About-Versioning-System-and-Git)
+* [About Versioning System and Git](https://github.com/bounswe/bounswe2016group5/wiki/About-Versioning-System-and-Git)
