@@ -14,102 +14,108 @@ Issues are categorized into one of several types. Type labels are almost never u
 
 Feature
 The issue is a request for new functionality including changes, enhancements, refactors, etc.
-* Bug
+* **Bug** :
 The issue documents broken, incorrect, or confusing behavior. This label is always accompanied by a severity label.
-* Duplicate
+* **Duplicate** :
 The issue is a duplicate of another feature request or bug report.
-* Upstream Bug
+* **Upstream Bug** :
 The issue is a result of an upstream issue.
-* Question
+* **Question** :
 The issue is more of a question than a request for new features or a report of broken features, but can sometimes lead to further discussion or changes of confusing or incongruous behavior or documentation.
-* Expected Behavior
+* **Expected Behavior** :
 The issue is a bug report of intended functionality.
+
 ## PRIORITY
 
 An issue's priority is relative to its functional area. If a bug report, for example, about gitfs indicates that all users of gitfs will encounter this bug, then a P1 label will be applied, even though users who are not using gitfs will not encounter the bug. If a feature is requested by many users, it may be given a high priority.
 
-* P1
+* **P1** :
 The issue will be seen by all users.
-* P2
+* **P2** :
 The issue will be seen by most users.
-* P3
+* **P3** :
 The issue will be seen by about half of users.
-* P4
+* **P4** :
 The issue will not be seen by most users. Usually the issue is a very specific use case or corner case.
+
 ## SEVERITY
 
 Severity labels are almost always only applied to issues labeled Bug.
 
-* Blocker
+* **Blocker** :
 The issue is blocking an impending release.
-* Critical
+* **Critical** :
 The issue causes data loss, crashes or hangs salt processes, makes the system unresponsive, etc.
-* High Severity
+* **High Severity** :
 The issue reports incorrect functionality, bad functionality, a confusing user experience, etc.
-* Medium Severity
+* **Medium Severity** :
 The issue reports cosmetic items, formatting, spelling, colors, etc.
+
 ## FUNCTIONAL AREA
 
 Many major components of Salt have corresponding GitHub labels. These labels are applied to all issues and pull requests as is reasonably appropriate. They are useful in organizing issues and pull requests according to the source code relevant to issues or the source code changed by pull requests.
 
-* Execution Module
-* File Servers
-* Grains
-* Multi-Master
-* Packaging Related to packaging of Salt, not Salt's support for package management.
-* Pillar
-* RAET
-* Returners
-* Runners
-* SPM
-* Salt-API
-* Salt-Cloud
-* Salt-SSH
-* Salt-Syndic
-* State Module
-* Tests
-* Transport
-* Windows
-* ZMQ
+* **Execution Module**
+* **File Servers**
+* **Grains**
+* **Multi-Master**
+* **Packaging Related to packaging of Salt, not Salt's support for package management.**
+* **Pillar**
+* **RAET**
+* **Returners**
+* **Runners**
+* **SPM**
+* **Salt-API**
+* **Salt-Cloud**
+* **Salt-SSH**
+* **Salt-Syndic**
+* **State Module**
+* **Tests**
+* **Transport**
+* **Windows**
+* **ZMQ**
+
 ## FUNCTIONAL GROUP
 
 These labels sort issues and pull requests according to the internal SaltStack engineering teams.
 
-* Core
+* **Core** :
 The issue or pull request relates to code that is central or existential to Salt itself.
-* Platform
+* **Platform** :
 The issue or pull request relates to support and integration with various platforms like traditional operating systems as well as containers, platform-based utilities like filesystems, command schedulers, etc., and system-based applications like webservers, databases, etc.
-* RIoT
+* **RIoT** :
 The issue or pull request relates to support and integration with various abstract systems like cloud providers, hypervisors, API-based services, etc.
-* Console
+* **Console** :
 The issue or pull request relates to the SaltStack enterprise console.
-Documentation
+* **Documentation** :
 The issue or pull request relates to documentation.
+
 ## STATUS
 
 Status labels are used to define and track the state of issues and pull requests. Not all potential statuses correspond to a label, but some statuses are common enough that labels have been created for them. If an issue has not been moved beyond the Blocked milestone, it is very likely that it will only have a status label.
 
-* Bugfix - back-port
+* **Bugfix - back-port** :
 The pull request needs to be back-ported to an older release branch. This is done by recreating the pull request against that branch. Once the back-port is completed, this label is replaced with a Bugfix - [Done] back-ported label. Normally, new features should go into the develop and bug fixes into the oldest supported release branch, see <which-salt-branch>.
-* Bugfix - [Done] back-ported
+* **Bugfix - [Done] back-ported** :
 The pull request has been back-ported to an older branch.
-* Cannot Reproduce
+* **Cannot Reproduce** :
 The issue is a bug and has been reviewed by a SaltStack engineer, but it cannot be replicated with the provided information and context. Those involved with the bug will need to work through additional ideas until the bug can be isolated and verified.
-* Confirmed
+* **Confirmed** :
 The issue is a bug and has been confirmed by a SaltStack engineer, who often documents a minimal working example that reproduces the bug.
-* Fixed Pending Verification
+* **Fixed Pending Verification** :
 The issue is a bug and has been fixed by one or more pull requests, which should link to the issue. Closure of the issue is contingent upon confirmation of resolution from the submitter. If the submitter reports a negative confirmation, this label is removed. If no response is given after a few weeks, then the issue will be assumed fixed and closed.
-* Info Needed
+* **Info Needed** :
 The issue needs more information before it can be verified and resolved. For a feature request this may include a description of the use cases. Almost all bug reports need to include at least the versions of salt and its dependencies, the system type and version, commands used, debug logs, error messages, and relevant configs.
-* Pending Changes
+* **Pending Changes** :
 The pull request needs additional changes before it can be merged.
-* Pending Discussion
+* **Pending Discussion** :
 The issue or pull request needs more discussion before it can be closed or merged. The status of the issue or pull request is not clear or apparent enough for definite action to be taken, or additional input from SaltStack, the submitter, or another party has been requested.
 
 If the issue is not a pull request, once the discussion has arrived at a cogent conclusion, this label will be removed and the issue will be accepted. If it is a pull request, the results of the discussion may require additional changes and thus, a Pending Changes label.
 
-* Won't Fix for Now
+* **Won't Fix for Now** :
 The issue is legitimate, but it is not something the SaltStack team is currently able or willing to fix or implement. Issues having this label may be revisited in the future.
+
 ## TYPE OF CHANGE
 
 Every pull request should receive a change label. These labels measure the quantity of change as well as the significance of the change. The amount of change and the importance of the code area changed are considered, but often the depth of secondary code review required and the potential repercussions of the change may also advise the label choice.
@@ -118,44 +124,46 @@ Core code areas include: state compiler, crypto engine, master and minion and sy
 
 Non-core code usually constitutes the specific set of plugins for each of the several plugin layers of Salt: execution modules, states, runners, returners, clouds, etc.
 
-* Minor Change
+* **Minor Change** :
 Less than 64 lines changed, or
 Less than 8 core lines changed
-* Medium Change
+* **Medium Change** :
 Less than 256 lines changed, or
 Less than 64 core lines changed
-* Master Change
+* **Master Change** :
 More than 256 lines changed, or
 More than 64 core lines changed
-* Expert Change
+* **Expert Change** :
 Needs specialized, in-depth review
+
 ## TEST STATUS
 
 These labels relate to the status of the automated tests that run on pull requests. If the tests on a pull request fail and are not overridden by one of these labels, the pull request submitter needs to update the code and/or tests so that the tests pass and the pull request can be merged.
 
-* Lint
+* **Lint** :
 The pull request has passed all tests except for the code lint checker.
-* Tests Passed
+* **Tests Passed** :
 The pull request has passed all tests even though some test results are negative. Sometimes the automated testing infrastructure will encounter internal errors unrelated to the code change in the pull request that cause test runs to fail. These errors can be caused by cloud host and network issues and also Jenkins issues like erroneously accumulating workspace artifacts, resource exhaustion, and bugs that arise from long running Jenkins processes.
+
 ## OTHER
 
 These labels indicate miscellaneous issue types or statuses that are common or important enough to be tracked and sorted with labels.
 
-* Awesome
+* **Awesome** :
 The pull request implements an especially well crafted solution, or a very difficult but necessary change.
-* Low Hanging Fruit
+* **Low Hanging Fruit** :
 The issue is trivial or almost trivial to implement or fix. Issues having this label should be a good starting place for new contributors to Salt.
-* Needs Testcase
+* **Needs Testcase** :
 The issue or pull request relates to a feature that needs test coverage. The pull request containing the tests should reference the issue or pull request having this label, whereupon the label should be removed.
-* Regression
+* **Regression** :
 The issue is a bug that breaks functionality known to work in previous releases.
-* Story
+* **Story** :
 The issue is used by a SaltStack engineer to track progress on multiple related issues in a single place.
-* Stretch
+* **Stretch** :
 The issue is an optional goal for the current sprint but may not be delivered.
-* ZD
+* **ZD** :
 The issue is related to a Zendesk customer support ticket.
-* <Release>
+* **\<Release\>** :
 The issue is scheduled to be implemented by <Release>. See <topics/releases/version_numbers> for a discussion of Salt's release codenames.
 
 [Source](https://docs.saltstack.com/en/latest/topics/development/labels.html)
