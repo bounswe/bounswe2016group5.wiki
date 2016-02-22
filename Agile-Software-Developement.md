@@ -24,4 +24,4 @@ In Agile projects, everybody talks with each other all the time. It is for movin
 
 It seems a very useful and easy method but in reality it is hard to apply.
 
-For more interesting things about agile development, see this [videos](https://www.youtube.com/watch?v=-zDct5d2smY&list=PL-oDrbs1HO2bXNrHyK7q3OgRWiONO80Rl). For more formal descriptions, take a look at [wikipedia page](https://en.wikipedia.org/wiki/Agile_software_development).
+For more interesting things about agile development, see these [videos](https://www.youtube.com/watch?v=-zDct5d2smY&list=PL-oDrbs1HO2bXNrHyK7q3OgRWiONO80Rl). For more formal definition, take a look at [wikipedia page](https://en.wikipedia.org/wiki/Agile_software_development).
