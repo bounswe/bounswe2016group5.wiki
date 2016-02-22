@@ -11,3 +11,5 @@ According to the book, the **five dysfunctions** are:
 The video we saw, is more about first matter "Absence of trust". According to this video, one member with absence of trust in a group can damage to group. So it is very important that each member of a group must trust to other members.
 
 [Source](https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team)
+
+## You could take a look at this beneficial and inspirational video too ===> [How To Talk](https://www.youtube.com/watch?v=eIho2S0ZahI)
