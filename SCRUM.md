@@ -1,6 +1,6 @@
 ## Scrum
 
-Scrum is one of agile software developement methods. For this method, we have 3 main features,
+Scrum is one of agile software development methods for management of projects. For this method, we have 3 main features,
 
 * **Transparency**: Daily notes must be taken and all these notes and other documentations can be seen everyone.
 
