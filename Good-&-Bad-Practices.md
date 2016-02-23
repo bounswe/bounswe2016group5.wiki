@@ -1,3 +1,5 @@
+## Good Practises in Software Engineering
+
 ### S.O.L.I.D.
 
 * “**SOLID**” is actually a group of object-oriented design principles used by individual developers when writing code. Each letter in “**SOLID**” represents one of the principles, which are:
@@ -28,6 +30,34 @@
 
 [Source](https://www.excella.com/insights/best-software-engineering-practices)
 
+## Bad Practises in Software Engineering
+
+* Ambiguous communication
+* Overwhelming complexity
+* Insufficient testing
+* Insufficient requirements management
+* Undetected inconsistencies among requirements, designs and implementations
+* Brittle architecture
+
+[Source](https://www.cs.utexas.edu/~mitra/csSummer2014/cs312/lectures/bestPractices.html)
 
 
+## A Different Approach: Principles Are Timeless Best Practices Are Fads
 
+Most best practices do apply pretty broadly and are generally helpful in a large number of different contexts.
+
+For example, it is considered a best practice to use a source control system and it doesn’t seem like there are many situations where this wouldn’t be the case.
+
+So doesn’t that make it a concrete rule or a principle?
+
+No, it is still too specific to be generally applied in all cases and the act of putting your code in source control does nothing to improve the quality of your software or software product. 
+
+**If you were to blindly follow any best practice and not apply that best practice in a way that brings out the underlying principle, you would be very unlikely to actually receive any benefit.**
+
+You see, **most best practices are actually derived from universally applicable principles that never change**.  That is why most best practices are good.
+
+The problem is applying the best practice itself in no way assures the benefit of its underlying principle.
+
+To put it plainly, there is something greater at work that makes it a good idea to check your code into a source control system.  It is entirely possible to follow the action, but completely miss the spirit of the action.
+
+[Source](http://simpleprogrammer.com/2013/02/17/principles-are-timeless-best-practices-are-fads/)
