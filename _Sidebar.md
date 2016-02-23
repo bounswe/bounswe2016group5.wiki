@@ -24,5 +24,5 @@
     * [SCRUM](SCRUM)
 * [Five Dysfunctions Of a Team](Five-Dysfunctions-Of-a-Team)
 * [Teamwork and Communication](Teamwork)
+    * [The Marsmallow Challenge](https://github.com/bounswe/bounswe2016group5/wiki/The-Marshmallow-Challenge)
 * [SDLC](Software-Development-Life-Cycle)
-* [The Marsmallow Challenge](https://github.com/bounswe/bounswe2016group5/wiki/The-Marshmallow-Challenge)
