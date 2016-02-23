@@ -2,7 +2,7 @@
 
 # What is **Software Development Life Cyle (SDLC)** ?
 
-I is a software development process used by software industry to design, develop and test high quality of softwares.
+It is a software development process used by software industry to design, develop and test high quality of softwares.
 
 * [**Waterfall Model**](http://zone.ni.com/reference/en-XX/help/371361J-01/lvdevconcepts/lifecycle_models/)
 	* System Requirements
