@@ -74,3 +74,7 @@ Some communication types and their effectiveness.
 ![](http://agilemodeling.com/images/communicationModes.gif)
 
 [source](http://www.wikihow.com/Communicate-Effectively)	
+
+Well, feel as a part of team is also an important question on player's mind.
+
+![Dilbert is being Dilbert.](https://www.citrix.com/blogs/wp-content/uploads/2010/11/Citrix_iPad+Strip+_Final.jpg)
