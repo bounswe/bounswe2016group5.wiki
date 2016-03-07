@@ -1,0 +1,4 @@
+### Definition Of Domain Analysis
+In software engineering, domain analysis, or product line analysis, is the process of analyzing related software systems in a domain to find their common and variable parts. It is a model of wider business context for the system. The term was coined in the early 1980s by James Neighbors.Domain analysis is the first phase of domain engineering. It is a key method for realizing systematic software reuse.In information science, the term "domain analysis" was suggested in 1995 by Birger Hjørland and H. Albrechtsen.
+
+Source: https://en.wikipedia.org/wiki/Domain_analysis
