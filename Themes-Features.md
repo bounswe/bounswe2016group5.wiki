@@ -14,3 +14,4 @@ Source of this short explanation of theme is [here](https://www.mountaingoatsoft
 - On every course pages and material pages, there should be a comment/discussion section.
 - Students can chat, share non-topic material in a twitter-like wall. Instructor should can view it.
 - Students should be notified about oncoming events, exams, via mobile app and mail.
+- Users should be able to search for an item on site semantically by keywords.
