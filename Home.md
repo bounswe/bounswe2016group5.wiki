@@ -1,4 +1,10 @@
 ###**Welcome To The bounswe2016group5 Wiki!**
+##**Project** 
+
+*  **"An exploratory learning platform"**
+
+* Project description is [here](https://github.com/bounswe/bounswe2016group5/wiki/Project-Description).
+
 
 # Group Members
 
