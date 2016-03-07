@@ -26,3 +26,9 @@ Ekrem should obey some traditional roles but stretching them most of the time. T
 ![](http://static.tvtropes.org/pmwiki/pub/images/arima_kousei.jpg)
 
 This is Arima Kyoko.Arima is born in Tokyo.He is 22 years old and currently a student in Tokyo University.His main hobbies are playing piano and listening to classical music.He spends a lot of time with his art,as a conclusion he wants an online learning platform for his courses at university,so that he could save time for his dear piano.
+
+* **Metin Sengul: A Father**
+
+![](https://i.ytimg.com/vi/_FedG_eww6M/hqdefault.jpg)
+
+Metin is 42 years old. He doesn't have a job. He has a son, who is going to high school now. Metin's only aim in his life is to be able to give to his child a better education, so he is looking for a good platform to easily learn some stuff about courses and then teach them to his son.
