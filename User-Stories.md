@@ -4,3 +4,8 @@ In software development and product management, a user story is a description co
 A user story encapsulates the action of one function making it possible for software developers to create a vertical slice of their work.
 
 Source: https://en.wikipedia.org/wiki/User_story
+
+### Examples:
+As a teacher,I want an online submit system,so that I can easily reach my student's projects.
+* It should have a maximum capacity that declared by the teacher.
+* It should have a deadline timer.
