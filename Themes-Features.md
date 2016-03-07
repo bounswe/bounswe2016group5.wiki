@@ -1,3 +1,10 @@
+##What is a theme/feature?
+
+- **Theme** is a collection of user stories. We could put a rubber band around that group of stories I wrote about monthly reporting and we'd call that a “theme.” Sometimes it's helpful to think about a group of stories so we have a term for that. Sticking with the movie analogy, in my DVD rack I have filed the James Bond movies together. They are a theme or grouping.
+
+Source of this short explanation of theme is [here](https://www.mountaingoatsoftware.com/blog/stories-epics-and-themes).
+
+
 ##Themes/Features :
 
 - Users have their customizable profile page with each course’s info, their exam note, attendance etc.
