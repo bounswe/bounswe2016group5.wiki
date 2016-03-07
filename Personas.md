@@ -21,7 +21,7 @@ Paul is a celebrity famous with his activist policy on human rights. He has been
 
 Ekrem should obey some traditional roles but stretching them most of the time. Teaching doesn’t come from pure information, he opposes, only with audiovisual and fun material can break their ice. They want to gag? Let them do it, be a part of it. Make them feel as a team. He needs a platform to attract their students to his course and give chance them to have fun inside those course site. Maybe one of his “olympic medal owner” friends can join them with a cool video, would be nice.
 
-* **Arima Kousei**
+* **Arima Kyoko**
 
 ![](http://static.tvtropes.org/pmwiki/pub/images/arima_kousei.jpg)
 
