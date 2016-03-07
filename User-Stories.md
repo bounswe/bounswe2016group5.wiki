@@ -9,3 +9,5 @@ Source: https://en.wikipedia.org/wiki/User_story
 As a teacher,I want an online submit system,so that I can easily reach my student's projects.
 * It should have a maximum capacity that declared by the teacher.
 * It should have a deadline timer.
+
+As a teacher,I want a controller for user traffic,so that I could see who is online or not.
