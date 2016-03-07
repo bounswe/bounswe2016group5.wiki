@@ -8,7 +8,7 @@ Meryem, 34, is a high school teacher who specialized in natural sciences.  She l
 
 * **The Activist: Paul Buno**
 
-
+![](https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2014/10/15/1413397021768/Bono-U2-014.jpg)
 Paul is a celebrity famous with his activist policy on human rights. He has been working for non-governmental organizations and campaigning for third-world for years.  He needs an exploratory learning platform to share his experience and knowledge. He wants to raise the awareness of global problems like women rights, child abuse, infant death. 
 
 
