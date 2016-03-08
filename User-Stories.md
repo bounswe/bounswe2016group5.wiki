@@ -6,13 +6,13 @@ A user story encapsulates the action of one function making it possible for soft
 Source: https://en.wikipedia.org/wiki/User_story
 
 ### Examples:
-1. As a teacher,I want an online submit system,so that I can easily reach my student's projects.
+1. As a teacher,I want an online submission system, so that I can easily reach my student's projects.
 
   * It should have a maximum capacity that declared by the teacher.
 
   * It should have a deadline timer.
 
-2. As a teacher,I want a controller for user traffic,so that I could see who is online or not.
+2. As a teacher,I want a controller for user traffic, so that I could see who is online or not.
 
 3. As a student, I want to edit my question so when I found an appropriate answer I can mark 
 that answer as 'Correct answer' so other students can see the answer quickly.
@@ -72,7 +72,7 @@ into a new chapter.
 
   * When writing comment or asking questions, there should be anonym option.
 
-12. As a learner, I want to a profile page, so I can be able to see all courses that I have 
+12. As a learner, I want a profile page, so I can be able to see all courses that I have 
 on my profile page.
 
 13. As a learner, I want to get information about course material of the courses that I'm 
@@ -177,3 +177,17 @@ its  performance.
   * ­Teacher should upload course material each week and there should be platform to 
 request notes of that class, so that students might help to compansate, or teacher 
 can  reply.
+
+33. As a teacher, I would like to prepare tests in my courses, so that my students can practise what they've learnt on their own.
+  
+  * Format of tests should be multiple choices.
+
+  * I want my students and myself to track my student's progress on the tests. Each student should only see its own progress.
+
+34. As a user, I want to search lectures according to their rankings. Because I don't want to waste my time while trying to learn something from a bad designed course.
+
+  * Only the participants of a course should be able to vote for that course.
+
+  * The ranking logic should be like IMDB where there is a lower limit of voters to get into list.
+
+35. As a user, I want to see highly demanded courses on my front page, so that I can spot what is trending and may choose some new areas for me.
