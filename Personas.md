@@ -3,6 +3,7 @@
 
 
 ![Meryem Kuri](http://cdn.meme.am/images/6246632.jpg)
+
 Meryem, 34, is a high school teacher who specialized in natural sciences.  She lives in Gebze and she has a kind of antisocial life, with few friends. She spends her free time mostly in the internet. She wants to share her knowledge not only about natural sciences but also other fields like geography and history. Thus, Meryem needs such platform to share her wisdom.
 
 
