@@ -40,8 +40,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.2.3.1 Bla bla
 
   * **1.3 Search Requirements**
+    * 1.3.1 Bla bla
 
-  * **1.3 Dashboard Requirements**
+  * **1.4 Dashboard Requirements**
     * **1.3.1** Guest Perspective
       * 1.3.1.1 Bla bla
     * **1.3.2** Member Perspective
