@@ -18,8 +18,14 @@
   We have prepared requirement templates individually. 
 
 #Minutes of the Meeting
-  Details of the project were discussed, such as user types, contents of the topics, user privileges.  
+  Details of the project were discussed, such as user types, contents of the topics, user privileges.
+
+  
   Software requirements international standards were overviewed.
+
+
   A template was created with separated sections: functional requirements, non-functional requirements, user requirements, system requirements, topic requirements, search requirements, messaging requirements. 
+
+
   Possible work plan was given details.
   
