@@ -18,66 +18,40 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Guest**
-      * Guests shall be able to register to the system by filling the registration form.
+      * Guests shall
       * Guests can benefit from bla bla
     * **1.1.2 Member**
-      * 1.1.2.1 Members should be able to login to the system via their registered e-mail address and the password.
+      * 1.1.2.1 Members shall login to the system via their registered e-mail address and the password.
       * 1.1.2.2 Members should be able to reset their password by an e-mail from the system when they forget their password.
       * 1.1.2.3 Members shall have a profile page which includes information, his/her medical history, appointments etc.
       * 1.1.2.4 Members should be able to edit their profiles.
       * 1.1.2.5 Members can benefit from every functionality of the system.     
-      * _**1.1.2.6 Members shall follow a topic**_
-        * 1.1.2.6.1 Lorem ipsum
-      * _**1.1.1.7 Members shall open a topic**_
-        * 1.1.2.7.1 Lorem ipsum
+      * 1.1.2.6 Members 
+  * **1.2 System Requirements**
 
-  * **1.2 Topic Requirements**
-    * **1.2.1** General Perspective
-      * 1.2.1.1 Bla bla
-    * **1.2.2** Instructer Perspective
-      * 1.2.2.1 Bla bla
-    * **1.2.3** Follower Perspective
-      * 1.2.3.1 Bla bla
+    * **1.2.1 Topic Requirements**
+      * **1.2.1.1 Comment Requirements**
 
-  * **1.3 Search Requirements**
-    * 1.3.1 Bla bla
+    * **1.2.2 Search Requirements**
 
-  * **1.4 Dashboard Requirements**
-    * **1.3.1** Guest Perspective
-      * 1.3.1.1 Bla bla
-    * **1.3.2** Member Perspective
-      * 1.3.2.1 Bla bla
+    * **1.2.3 Messaging Requirements**
+    
 
 ##2. Non-Functional Requirements 
 
-   * **2.1 Security and Reliability**
-     * 2.1.1 There should be a system for protecting private informations, database, encrypted informations from unwanted people.
-     * 2.1.2 All the records and database shall be copied monthly for possible failures
-.
-   * **2.2 Usability**
-     * 2.2.1 The application should have a helpful, understandable and not complicated user interface so that everyone can easliy use it.
-     * 2.2.2 The language of the application should be plain so that there will no any confusion.
-     * 2.2.3 Usability shall be tested with several user groups by user tests. 
-     * 2.2.4 In the web page, member should be able to see what he or she wants to see in 3 clicks.
+* **2.1 User Requirements**
+    * **2.1.1 Guest**
+    * **2.1.2 Member**
+* **2.2 System Requirements**
 
-   * **2.3 Server Capacity**
-     * 2.3.1 All the user should be able to use application simultaneously.
-     * 2.3.2 The system should be able to used by 1000 users simultaneously.
+  * **2.2.1 Topic Requirements**
+      
+      * **2.2.1.1 Comment Requirements**
 
-   * **2.4 Efficiency**_ 
-     * 2.4.1 The user shall be responsed in maximum 2 seconds.
+  * **2.2.2 Search Requirements**
 
-   * **2.5 Availability**
-     * 2.5.1 The system should be implemented as both Android application and web application
-     * 2.5.2 The system shall run everytime except the maintenance periods.
-     * 2.5.3 The android application shall also be available for mobile devices.
-     * 2.5.4 When the system crushes down, it should be available in one day.
-
-   * **2.5 Platform Support**
-     * 2.5.1 The application shall provide support for android 2.3 or later versions.
-     * 2.5.2 The website shall provide support for IE 8 or later, Mozilla Firefox, Google Chrome, Opera, and Safari browsers.
-
-
+  * **2.2.3 Messaging Requirements**
+    
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
 
