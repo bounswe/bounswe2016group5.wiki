@@ -22,8 +22,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.1.1.2 Unregistered users shall be able to access contents of the website.
       * 1.1.1.3 Unregistered users shall be able to search with advanced search options.
     * **1.1.2 Registered Users**
-      * 1.1.2.1 Registered users shall login to the system via their registered e-mail address and the password.
-      * 1.1.2.2 Registered users should be able to reset their password by an e-mail from the system when they forget their password.
+      * 1.1.2.1 Reqistered users shall be able to possess the functionalities of unregistered users stated with 1.1.1.2 and 1.1.1.3 items.
+      * 1.1.2.2 Registered users shall login to the system via their registered e-mail address and the password.
+      * 1.1.2.3 Registered users should be able to reset their password by an e-mail from the system when they forget their password.
       * 1.1.2.3 Registered users shall have a profile page which includes information, his/her medical history, appointments etc.
       * 1.1.2.4 Registered users should be able to edit their profiles.
       * 1.1.2.5 Registered users can benefit from every functionality of the system.     
