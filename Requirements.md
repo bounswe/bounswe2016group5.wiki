@@ -1,7 +1,7 @@
 ![](http://asmarterplanet.com/mobile-enterprise/files/mobile-application-project-management.png)
 
 #Summary 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+This project is an exploratory learning platform which gives the users an opportunity for interactive learning. There are no boring explanations, parrot-fashion definitions as commonplaces but a place that people can exalt and share their wisdom. 
 
 
 #Background 
@@ -18,6 +18,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Unregistered Users**
+      * Unregistered users shall be able to register with a valid e-mail address.  
       * Unregistered users shall be able to access contents of the website.
       * Unregistered users shall be able to search with advanced search options.
     * **1.1.2 Registered Users**
