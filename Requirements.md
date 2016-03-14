@@ -18,9 +18,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Unregistered Users**
-      * Unregistered users shall be able to register with a valid e-mail address.  
-      * Unregistered users shall be able to access contents of the website.
-      * Unregistered users shall be able to search with advanced search options.
+      * 1.1.1.1 Unregistered users shall be able to register with a valid e-mail address.  
+      * 1.1.1.2 Unregistered users shall be able to access contents of the website.
+      * 1.1.1.3 Unregistered users shall be able to search with advanced search options.
     * **1.1.2 Registered Users**
       * 1.1.2.1 Registered users shall login to the system via their registered e-mail address and the password.
       * 1.1.2.2 Registered users should be able to reset their password by an e-mail from the system when they forget their password.
