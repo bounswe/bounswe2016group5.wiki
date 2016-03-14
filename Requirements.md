@@ -17,16 +17,16 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
 ##1. Functional Requirements 
   * **1.1 User Requirements**
-    * **1.1.1 Guest**
-      * Guests shall
-      * Guests can benefit from bla bla
-    * **1.1.2 Member**
-      * 1.1.2.1 Members shall login to the system via their registered e-mail address and the password.
-      * 1.1.2.2 Members should be able to reset their password by an e-mail from the system when they forget their password.
-      * 1.1.2.3 Members shall have a profile page which includes information, his/her medical history, appointments etc.
-      * 1.1.2.4 Members should be able to edit their profiles.
-      * 1.1.2.5 Members can benefit from every functionality of the system.     
-      * 1.1.2.6 Members 
+    * **1.1.1 Unregistered Users**
+      * Unregistered users shall be able to access contents of the website.
+      * Unregistered users shall be able to search with advanced search options.
+    * **1.1.2 Registered Users**
+      * 1.1.2.1 Registered users shall login to the system via their registered e-mail address and the password.
+      * 1.1.2.2 Registered users should be able to reset their password by an e-mail from the system when they forget their password.
+      * 1.1.2.3 Registered users shall have a profile page which includes information, his/her medical history, appointments etc.
+      * 1.1.2.4 Registered users should be able to edit their profiles.
+      * 1.1.2.5 Registered users can benefit from every functionality of the system.     
+      * 1.1.2.6 Registered users
   * **1.2 System Requirements**
 
     * **1.2.1 Topic Requirements**
