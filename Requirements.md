@@ -9,7 +9,7 @@ The aim of this document is explaining the requirements of ‘An exploratory lea
  
 Glossary part consists of keywords that are used very much in ‘Requirements’ part and their explanations.  This section is totally for giving prior knowledge about our project.
 
-Requierements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. _There are four subtopics in this part: User Requirements, Event Requirements, Group Requirements and System Requirements_. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
+Requierements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. _There are four subtopics in this part: User Requirements, Topic Requirements, Search Requirements and Dashboard Requirements_. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
 
 ![](http://agafonovslava.com/image.axd?picture=%2F2013%2F11%2Frequirements.jpg)
 
