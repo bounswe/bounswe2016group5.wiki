@@ -18,25 +18,29 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Unregistered Users**
-      * 1.1.1.1 Unregistered users shall be able to register with a valid e-mail address.  
-      * 1.1.1.2 Unregistered users shall be able to access contents of the website.
-      * 1.1.1.3 Unregistered users shall be able to search with advanced search options.
+      * 1.1.1.1 System shall detect unregistered users.
+      * 1.1.1.2 System shall show topics/comment(?) to unregistered users.
+      * 1.1.1.3 System shall prevent unregistered users to write comments on a topic.
+      *	1.1.1.4 System shall prevent unregistered users to follow a topic(course?).
     * **1.1.2 Registered Users**
-      * 1.1.2.1 Reqistered users shall be able to possess the functionalities of unregistered users stated with 1.1.1.2 and 1.1.1.3 items.
-      * 1.1.2.2 Registered users shall login to the system via their registered e-mail address and the password.
-      * 1.1.2.3 Registered users should be able to reset their password by an e-mail from the system when they forget their password.
-      * 1.1.2.3 Registered users shall have a profile page which includes information, his/her medical history, appointments etc.
-      * 1.1.2.4 Registered users should be able to edit their profiles.
-      * 1.1.2.5 Registered users can benefit from every functionality of the system.     
-      * 1.1.2.6 Registered users
+      * 1.1.2.1 Registered users shall have an id(name/surname ? email ? etc.).
+      *	1.1.2.2 Registered users shall have a profile page.
+      *	1.1.2.3 System shall inform registered users about the topic they writed comment(s) on.
+      *	1.1.2.4 System shall provide to edit a profile page for registered users.
   * **1.2 System Requirements**
 
     * **1.2.1 Topic Requirements**
-      * **1.2.1.1 Comment Requirements**
-
+      * 1.2.1.1 System shall follow the topics.
+      * 1.2.1.2	System shall detect the inappropriate topics.
+      * **1.2.1.3 Comment Requirements**
+        * 1.2.1.3.1 System shall allow to registered users to write comment(s) on topics.
+      * 1.2.1.4 System shall allow to registered users to rate topics.	
     * **1.2.2 Search Requirements**
-
+      * 1.2.2.1 System shall have a searching algorithm(?).
+      * 1.2.2.2 System shall show topics/comments according to their semantic tags.
+      * 1.2.2.3 System shall show searching results in the order according to their rating.
     * **1.2.3 Messaging Requirements**
+      * 1.2.3.1 System shall have a messaging system(email ? chat ? etc.).
     
 
 ##2. Non-Functional Requirements 
