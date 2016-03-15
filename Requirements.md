@@ -51,6 +51,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **2.2 Analytics**
   * **2.3 Supportability and Maintainability**
   * **2.4 Usability**
+     * 2.5.1 System shall provide a user manual(?) for clients, so any literate person shall be able to use the website. 
   * **2.5 Reliability**
      * 2.5.1 System shall break down once for a month at most.
      * 2.5.2 System should fix the crash problem at 8 hours maximum.
@@ -58,9 +59,14 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **2.6 Effectiveness**
   * **2.7 Scalability**
   * **2.8 Security**
-    * 2.8.1 Every registered users shall have min. 8 max. 16 characters password.
-    * 2.8.2 System shall guarantee the personal data protection by using a hashing(?) algorithm.
-    
+     * 2.8.1 Every registered users shall have min. 8 max. 16 characters password.
+     * 2.8.2 System shall guarantee the personal data protection by using a hashing(?) algorithm.
+  * **2.9 Portability**
+     * 2.9.1 System shall be able to work on the following web browsers:
+       * Google Chrome - Versions later than or equal to 41.0.2272.101
+       * Mozilla Firefox - Versions later than or equal to 36.0.4
+     * 2.9.2 System  shall have an Android client that should work on the versions later than or equal to 5.0 Lolipop.
+     
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
 
