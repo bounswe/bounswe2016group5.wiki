@@ -59,6 +59,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **2.7 Scalability**
   * **2.8 Security**
     * 2.8.1 Every registered users shall have min. 8 max. 16 characters password.
+    * 2.8.2 System shall guarantee the personal data protection by using a hashing(?) algorithm.
     
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
