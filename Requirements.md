@@ -45,18 +45,17 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
 ##2. Non-Functional Requirements 
 
-* **2.1 User Requirements**
-    * **2.1.1 Guest**
-    * **2.1.2 Member**
-* **2.2 System Requirements**
-
-  * **2.2.1 Topic Requirements**
-      
-      * **2.2.1.1 Comment Requirements**
-
-  * **2.2.2 Search Requirements**
-
-  * **2.2.3 Messaging Requirements**
+  * **2.1 Language**
+    * 2.1.1 System shall have English and Turkish user interfaces.
+    * 2.1.2 System shall ask to users first the language(Turkish/English).
+  * **2.2 Analytics**
+  * **2.3 Supportability and Maintainability**
+  * **2.4 Usability**
+  * **2.5 Reliability**
+  * **2.6 Effectiveness**
+  * **2.7 Scalability**
+  * **2.8 Security**
+    * 2.8.1 Every registered users shall have min. 8 max. 16 characters password.
     
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
