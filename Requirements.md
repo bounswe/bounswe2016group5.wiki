@@ -52,6 +52,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **2.3 Supportability and Maintainability**
   * **2.4 Usability**
   * **2.5 Reliability**
+     * 2.5.1 System shall break down once for a month at most.
+     * 2.5.2 System should fix the crash problem at 8 hours maximum.
+     * 2.5.3 System should shall save the last state just before it is crashed.
   * **2.6 Effectiveness**
   * **2.7 Scalability**
   * **2.8 Security**
