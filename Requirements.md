@@ -37,6 +37,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * **1.2.1.2 Comment Requirements**
         * 1.2.1.2.1 Comments shall have at most 10000 characters.
         * 1.2.1.2.2 Comments which have quotations shall include reference of that quotation.
+        * 1.2.1.2.3 User Tagging
       * **1.2.1.3 Rating Requirements**
         * 1.2.1.3.1 Rating system shall have only upvote and downvote choices.
         * 1.2.1.3.2 Each registered user shall be able to rate a topic at most once.
@@ -55,13 +56,11 @@ Child abuse, Spam or misleading, Infringes rights.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
         
     * **1.2.2 Search Requirements**
-      * 1.2.2.1 System shall have a searching algorithm.
-      * 1.2.2.2 System shall show topics/comments according to their semantic tags.
-      * 1.2.2.3 System shall show searching results in the order according to their rating.
+      * 1.2.2.1 Search system shall have options to search within topic headers, usernames and tags.
+      * 1.2.2.2 Search system shall show searching results with respect to their ratings or date added.
 
     * **1.2.3 Messaging Requirements**
-      * 1.2.3.1 System shall have a messaging system(email ? chat ? etc.).
-    
+      * 1.2.3.1 
 
 ##2. Non-Functional Requirements 
 
