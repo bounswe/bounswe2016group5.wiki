@@ -8,6 +8,7 @@
 * [Requirements](Requirements)
 * [Initial Plan](Initial-Plan)
 * [RAM](Responsibility-Assignment-Matrix)
+* [Communication Plan](Communication-Plan)
 
 # Meeting Notes
 
