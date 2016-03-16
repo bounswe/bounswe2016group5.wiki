@@ -52,11 +52,10 @@ Child abuse, Spam or misleading, Infringes rights.
       * **1.2.1.7 Quiz Requirements**
         * 1.2.1.7.1 Topic opener shall be able to prepare quizes related to his/her topic.
         * 1.2.1.7.2 Quizes shall have at least 3 question at most 20 questions.
-        * 1.2.1.7.3 
-
-
+          * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
+        
     * **1.2.2 Search Requirements**
-      * 1.2.2.1 System shall have a searching algorithm(?).
+      * 1.2.2.1 System shall have a searching algorithm.
       * 1.2.2.2 System shall show topics/comments according to their semantic tags.
       * 1.2.2.3 System shall show searching results in the order according to their rating.
 
