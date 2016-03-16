@@ -46,10 +46,10 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.7.1 Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, Child abuse, Spam or misleading, Infringes rights. 
       * 1.2.1.8 An admin shall delete a topic which has reported and includes reported issues.
       * 1.2.1.9 When a registered user opens a topic system gives this user privileges.
-        * 1.2.1.9.1 The privileges shall only valid for the opened topic
+        * 1.2.1.9.1 The privileges shall only valid for the opened topic.
         * 1.2.1.9.2 Topic opener may delete any comments.
         * 1.2.1.9.3 Topic opener may block any registered user to follow and write comment to his/her topic.
-        * 1.2.1.9.4 Topic opener may delete his topic.
+        * 1.2.1.9.4 Topic opener may delete his/her topic.
     * **1.2.2 Search Requirements**
       * 1.2.2.1 System shall have a searching algorithm(?).
       * 1.2.2.2 System shall show topics/comments according to their semantic tags.
