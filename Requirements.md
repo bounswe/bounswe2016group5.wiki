@@ -35,7 +35,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
     * **1.2.1 Topic Requirements**
       * 1.2.1.1 Topics shall have at least one semantic tag.
       * **1.2.1.2 Comment Requirements**
-        * 1.2.1.2.1 Comments shall have at most 10000 characters.
+        * 1.2.1.2.1 Comments shall have at least 1 at most 10000 characters.
         * 1.2.1.2.2 Comments which have quotations shall include reference of that quotation.
         * 1.2.1.2.3 User Tagging
       * **1.2.1.3 Rating Requirements**
@@ -60,34 +60,31 @@ Child abuse, Spam or misleading, Infringes rights.
       * 1.2.2.2 Search system shall show searching results with respect to their ratings or date added.
 
     * **1.2.3 Messaging Requirements**
-      * 1.2.3.1 
+      * 1.2.3.1 Messages shall have at most 10000 characters.
+      * 1.2.3.2 Messages shall have only texts.
+      * 1.2.3.3 Any registered user shall be able to send message to any registered user.
 
-##2. Non-Functional Requirements 
-
+##2. Non-Functional Requirements
   * **2.1 Language**
     * 2.1.1 System shall have English and Turkish user interfaces.
     * 2.1.2 System shall ask to users first the language(Turkish/English).
-  * **2.2 Analytics**
-  * **2.3 Supportability and Maintainability**
-    * 2.3.1 System shall have a modular desing to integrate new features easily.
-    * 2.3.2 System shall support old versions for 2(?) years.
-    * 2.3.3 Clients shall be able to get wind of updates of the system in one week on Google Play Store.
-  * **2.4 Usability**
-    * 2.5.1 System shall provide a user manual(?) for clients, so any literate person shall be able to use the website. 
-  * **2.5 Reliability**
-    * 2.5.1 System shall break down once for a month at most.
-    * 2.5.2 System should fix the crash problem at 8 hours maximum.
-    * 2.5.3 System should shall save the last state just before it is crashed.
-  * **2.6 Effectiveness**
-  * **2.7 Scalability**
-  * **2.8 Security**
-    * 2.8.1 Every registered users shall have min. 8 max. 16 characters password.
-    * 2.8.2 System shall guarantee the personal data protection by using a hashing(?) algorithm.
-  * **2.9 Portability**
-    * 2.9.1 System shall be able to work on the following web browsers:
+  * **2.2 Supportability and Maintainability**
+    * 2.2.1 System shall have a modular desing to integrate new features easily.
+    * 2.2.2 System shall support old versions for 2(?) years.
+    * 2.2.3 Clients shall be able to get wind of updates of the system in one week on Google Play Store.
+  * **2.3 Usability**
+    * 2.3.1 System shall provide a user manual for clients, so any literate person shall be able to use the website. 
+  * **2.4 Reliability**
+    * 2.4.1 System should fix the crash problem at 8 hours maximum.
+    * 2.4.2 System shall save the last state just before it is crashed.
+  * **2.5 Security**
+    * 2.5.1 Every registered users shall have min. 8 max. 16 characters password.
+    * 2.5.2 System shall guarantee the personal data protection by using a hashing algorithm.
+  * **2.6 Portability**
+    * 2.6.1 System shall be able to work on the following web browsers:
       * Google Chrome - Versions later than or equal to 41.0.2272.101
       * Mozilla Firefox - Versions later than or equal to 36.0.4
-    * 2.9.2 System  shall have an Android client that should work on the versions later than or equal to 2.7 (5.0 cok yuksekti, kullanan sayisi az)
+    * 2.6.2 System  shall have an Android client that should work on the versions later than or equal to 4.0
      
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
@@ -112,7 +109,7 @@ Child abuse, Spam or misleading, Infringes rights.
 
  * **Interface:** The visual part of website or application where user can interact with application.  
 
- * **Topic:** 
+ * **Topic:** A text based content which has a header and a body. A Topic can contain comment section, resource section and quiz section.
 
  * **Topic Opener:**  A registered user who opens a topic. 
 
