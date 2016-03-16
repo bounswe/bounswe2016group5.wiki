@@ -27,14 +27,26 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       *	1.1.2.2 Registered users shall have a profile page.
       *	1.1.2.3 System shall inform registered users about the topic they writed comment(s) on.
       *	1.1.2.4 System shall provide to edit a profile page for registered users.
+      *	1.1.2.5 Registered users shall login to the system via their registered email adress and password.
+      *	1.1.2.6 Registered users may reset their password.
+        * 1.1.2.6.1 System shall send the new password to the user's eamil address.
+      *	1.1.2.7 Registered users may edit their profile pages.
   * **1.2 System Requirements**
-
     * **1.2.1 Topic Requirements**
-      * 1.2.1.1 System shall follow the topics.
-      * 1.2.1.2	System shall detect the inappropriate topics.
-      * **1.2.1.3 Comment Requirements**
-        * 1.2.1.3.1 System shall allow to registered users to write comment(s) on topics.
-      * 1.2.1.4 System shall allow to registered users to rate topics.	
+      * 1.2.1.1 System shall follow the topics.(burda kastedileni anlayamadim)
+      * 1.2.1.2	System shall detect the inappropriate topics. (bu system tarafindan degil de raporlamayla olabilecek bisi)
+      * 1.2.1.3	Registered users may open a topic.
+      * 1.2.1.4	Registered users may follow a topic.
+      * **1.2.1.5 Comment Requirements**
+        * 1.2.1.5.1 System shall allow to registered users to write comment(s) on topics.
+      * **1.2.1.6 Rating Requirements**
+        * 1.2.1.6.1 System shall allow to registered users to rate topics. (bunun yerine Registered users may rate topics)
+        * 1.2.1.6.2 Each registered user shall only rate a topic once.
+      * 1.2.1.7 A registered user may report a topic by selecting one of the reasons.
+        * 1.2.1.7.1 Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, Child abuse, Spam or misleading, Infringes rights. 
+      * 1.2.1.8 An admin shall delete a topic which has reported and includes repoted issues.
+      * 1.2.1.9 When a registered user opens a topic system gives this user privileges.
+        * 1.2.1.9.1 Topic opener may 
     * **1.2.2 Search Requirements**
       * 1.2.2.1 System shall have a searching algorithm(?).
       * 1.2.2.2 System shall show topics/comments according to their semantic tags.
