@@ -6,7 +6,7 @@
 * [User Stories](User-Stories)
 * [Domain Analysis](Domain-Analysis)
 * [Requirements](Requirements)
-
+* [Initial Plan](Initial-Plan)
 
 # Meeting Notes
 
