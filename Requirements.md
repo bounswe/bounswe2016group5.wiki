@@ -18,43 +18,48 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Unregistered Users**
-      * 1.1.1.1 System shall detect unregistered users.
-      * 1.1.1.2 System shall show topics/comment(?) to unregistered users.
-      * 1.1.1.3 System shall prevent unregistered users to write comments on a topic.
-      *	1.1.1.4 System shall prevent unregistered users to follow a topic(course?).
-      * 1.1.1.5 Unregistered users shall view first comment of each topic to get general information. 
+      * 1.1.1.1 Unregistered users shall register to the system by filling registration form to become a registered user.
+      * 1.1.1.2 Unregistered users shall be able to only view topics and all comments except course materials.
+      * 1.1.1.3 Unregistered users shall be able to view user profiles if user allows.
     * **1.1.2 Registered Users**
-      * 1.1.2.1 Registered users shall have an id(name/surname ? email ? etc.).
+      * 1.1.2.1 Registered users shall login to the system via their registered email adress/username and password.
       *	1.1.2.2 Registered users shall have a profile page.
-      *	1.1.2.3 System shall inform registered users about the topic they writed comment(s) on.
-      *	1.1.2.4 System shall provide to edit a profile page for registered users.
-      *	1.1.2.5 Registered users shall login to the system via their registered email adress and password.
-      *	1.1.2.6 Registered users may reset their password.
-        * 1.1.2.6.1 System shall send the new password to the user's eamil address.
-      *	1.1.2.7 Registered users may edit their profile pages.
+      *	1.1.2.3 Registered users shall be able to edit their profile page.
+      *	1.1.2.5 Registered users shall be able to reset their password.
+        * 1.1.2.5.1 System shall send the new password to the user's eamil address.
+      * 1.1.2.3	Registered users shall be able to open a topic.
+      *	1.1.2.5 Registered users shall be able to follow other registered users' channels.
+      *	1.1.2.5 Registered users shall be able to rate topics.
+
   * **1.2 System Requirements**
     * **1.2.1 Topic Requirements**
-      * 1.2.1.1 System shall follow the topics.(burda kastedileni anlayamadim)
-      * 1.2.1.2	System shall detect the inappropriate topics. (bu system tarafindan degil de raporlamayla olabilecek bisi)
-      * 1.2.1.3	Registered users may open a topic.
-      * 1.2.1.4	Registered users may follow a topic.
-      * **1.2.1.5 Comment Requirements**
-        * 1.2.1.5.1 System shall allow to registered users to write comment(s) on topics.
-      * **1.2.1.6 Rating Requirements**
-        * 1.2.1.6.1 System shall allow to registered users to rate topics. (bunun yerine Registered users may rate topics)
-        * 1.2.1.6.2 Each registered user shall only rate a topic once.
-      * 1.2.1.7 A registered user may report a topic by selecting one of the reasons.
-        * 1.2.1.7.1 Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, Child abuse, Spam or misleading, Infringes rights. 
-      * 1.2.1.8 An admin shall delete a topic which has reported and includes reported issues.
-      * 1.2.1.9 When a registered user opens a topic system gives this user privileges.
-        * 1.2.1.9.1 The privileges shall only valid for the opened topic.
-        * 1.2.1.9.2 Topic opener may delete any comments on that topic.
-        * 1.2.1.9.3 Topic opener may block any registered user to follow and write comment to his/her topic.
-        * 1.2.1.9.4 Topic opener may delete his/her topic.
+      * 1.2.1.1 Topics shall have at least one semantic tag.
+      * **1.2.1.2 Comment Requirements**
+        * 1.2.1.2.1 Comments shall have at most 10000 characters.
+        * 1.2.1.2.2 Comments which have quotations shall include reference of that quotation.
+      * **1.2.1.3 Rating Requirements**
+        * 1.2.1.3.1 Rating system shall have only upvote and downvote choices.
+        * 1.2.1.3.2 Each registered user shall be able to rate a topic at most once.
+      * 1.2.1.4 A registered user may report a topic by selecting one of the reasons.
+        * 1.2.1.4.1 Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, 
+Child abuse, Spam or misleading, Infringes rights. 
+      * 1.2.1.5 An admin shall delete a topic which has reported and includes reported issues.
+      * 1.2.1.6 When a registered user opens a topic system gives this user privileges.
+        * 1.2.1.6.1 The privileges shall only valid for this opened topic.
+        * 1.2.1.6.2 Topic opener should delete any comments on that topic.
+        * 1.2.1.6.3 Topic opener shall be able to block any registered user to write comment a to his/her topic.
+        * 1.2.1.6.4 Topic opener shall be able to delete his/her topic.
+      * **1.2.1.7 Quiz Requirements**
+        * 1.2.1.7.1 Topic opener shall be able to prepare quizes related to his/her topic.
+        * 1.2.1.7.2 Quizes shall have at least 3 question at most 20 questions.
+        * 1.2.1.7.3 
+
+
     * **1.2.2 Search Requirements**
       * 1.2.2.1 System shall have a searching algorithm(?).
       * 1.2.2.2 System shall show topics/comments according to their semantic tags.
       * 1.2.2.3 System shall show searching results in the order according to their rating.
+
     * **1.2.3 Messaging Requirements**
       * 1.2.3.1 System shall have a messaging system(email ? chat ? etc.).
     
