@@ -7,24 +7,38 @@ Source of this short explanation of theme is [here](https://www.mountaingoatsoft
 
 ##Themes/Features :
 
-1. Users have their customizable profile page with each course’s info, their exam note, attendance etc.
+1. Users have channels, they can instruct a topic by this channel of them. Also topics followed could be showed to other users due to their approval.
 
-2. Each user should be able to give and take courses.
+2. Main topics have channels, topics should be tagged with related topics so that topic drops on that topic's channel.
 
-3. On profile pages, there should be two sections for giving and taking course.
+3. Instructor privilege is only supplied in one's owned topic.
 
-4. Users should be able to create course pages and material pages.
+4. When one opens a topic, gets moderator privileges and can share this with selected users.
 
-5. Instructor should be able to invite people to comment from outside, so public sign-up would be nice with instructor’s approval.
+5. Users have karma points, in the background, nothing showed. But each comment of them can be liked and disliked, so that karma points will shape. By this karma points users can get badges in their profile pages.
 
-6. On every course pages and material pages, there should be a comment/discussion section.
+6. Users can follow or mute each other.
 
-7. Students of a course should be able to chat, share non-topic material in a twitter-like wall. Instructor of that course should also be able to view it.
+7. Instructor and moderator posts in topics are highlighted, also can be filtered, so its easy to follow useful material.
 
-8. Students of a course should be notified about oncoming events, exams about that course via mobile app and mail.
+8. Multimedia sharing must get instructor or moderator approval.
 
-9. Users should be able to search for an item on site semantically by keywords.
+9. Instructors and moderators can mark comments as "helpful" and those comments should can be filtered.
 
-10. Users should be able to take self-tests and there should be a tracking system for their progress.
+10. Each user should be able to give and take courses.
 
-11. There should be a ranking system for courses which only the participants of that courses should be able to vote.
+11. Instructor should be able to invite people to comment.
+
+12. Topic pages are divided into 3. Timeline of posts, materials and QA section (where people can discuss forum-like).
+
+13. Followers of a topic should be notified about oncoming events, exams about that course via mobile app and mail.
+
+14. Users should be able to search for an item on site semantically by keywords.
+
+15. Instructor can create a quiz or trivia and surveys. The results should be showed in materials page.
+
+16. Private chat between users should can be supplied.
+
+17. Public view is available, yet just signed-up users can use site, visitors just can view.
+
+18. Topics should can be private also, so that instructor just invites specific people to join.
