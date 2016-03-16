@@ -22,6 +22,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.1.1.2 System shall show topics/comment(?) to unregistered users.
       * 1.1.1.3 System shall prevent unregistered users to write comments on a topic.
       *	1.1.1.4 System shall prevent unregistered users to follow a topic(course?).
+      * 1.1.1.5 Unregistered users shall view first comment of each topic to get general information. 
     * **1.1.2 Registered Users**
       * 1.1.2.1 Registered users shall have an id(name/surname ? email ? etc.).
       *	1.1.2.2 Registered users shall have a profile page.
