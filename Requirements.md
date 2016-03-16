@@ -89,9 +89,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
 #Glossary
 
- * **Member:** A person who can create account and enter the system as a user.
+ * **Registered User:** A person who can create account and enter the system as a user.
 
- * **Guest:** A person who can temporarily enter website and see limited things according to policies.
+ * **Unregistered User:** A person who can temporarily enter website and see limited things according to policies.
 
  * **Admin:** A person who responsible for managing   a computer or network , updating security settings, providing valuable help about  the problem etc. . Also, that person  has full access to the system because of  his/her responsibilties.
 
@@ -109,13 +109,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
  * **Interface:** The visual part of website or application where user can interact with application.  
 
- * **Creator:** The creator of a group is the member who creates the group. The creator is the only member who can set/change the privacy options of a group and delete a group.
+ * **Topic:** 
 
- * **Moderator:** A member of a group who is responsible of moderating the group by accepting new members, banning ill-behaving members etc.
+ * **Topic Opener:**  A registered user who opens a topic. 
 
- * **Group member:** A group member is a member who has joined a group and can share content on the group page.
 
- * **Event:** Something that occurs in a certain place during a particular interval of time.
-
- * **Group:** A number of persons or things ranged or considered together as being related in some way.
 ***
