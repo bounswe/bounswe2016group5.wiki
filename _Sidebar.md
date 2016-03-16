@@ -7,6 +7,7 @@
 * [Domain Analysis](Domain-Analysis)
 * [Requirements](Requirements)
 * [Initial Plan](Initial-Plan)
+* [RAM](Responsibility-Assignment-Matrix)
 
 # Meeting Notes
 
