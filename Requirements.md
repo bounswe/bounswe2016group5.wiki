@@ -44,7 +44,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.6.2 Each registered user shall only rate a topic once.
       * 1.2.1.7 A registered user may report a topic by selecting one of the reasons.
         * 1.2.1.7.1 Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, Child abuse, Spam or misleading, Infringes rights. 
-      * 1.2.1.8 An admin shall delete a topic which has reported and includes repoted issues.
+      * 1.2.1.8 An admin shall delete a topic which has reported and includes reported issues.
       * 1.2.1.9 When a registered user opens a topic system gives this user privileges.
         * 1.2.1.9.1 The privileges shall only valid for the opened topic
         * 1.2.1.9.2 Topic opener may delete any comments.
