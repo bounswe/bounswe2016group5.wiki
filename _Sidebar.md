@@ -6,7 +6,7 @@
 * [User Stories](User-Stories)
 * [Domain Analysis](Domain-Analysis)
 * [Requirements](Requirements)
-* [Initial Plan](Initial-Plan)
+* [Plan](https://github.com/bounswe/bounswe2016group5/blob/master/learning_platform.pod?raw=true)
 * [RAM](Responsibility-Assignment-Matrix)
 * [Communication Plan](Communication-Plan)
 
