@@ -1,1 +1,0 @@
-You can download our initial plan [here](https://www.dropbox.com/s/7lnvfuwie9kpbaq/learning_platform.pod?dl=0).
