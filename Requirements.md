@@ -18,7 +18,8 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
     * **1.1.1 Unregistered Users**
-      * 1.1.1.1 Unregistered users shall register to the system by filling registration form to become a registered user. Registration form contains mandatory fields such as username, password, email address and non mandatory fields such as real name, occupation, location and time zone selection.(?)
+      * 1.1.1.1 Unregistered users shall register to the system by filling registration form to become a registered user. 
+        * 1.1.1.1.1 Registration form contains mandatory fields such as username, password, email address and non mandatory fields such as real name, occupation, location and time zone selection.(?)
       * 1.1.1.2 Unregistered users shall be able to only view topics and all comments except course materials.
       * 1.1.1.3 Unregistered users shall be able to view user profiles if user allows.
     * **1.1.2 Registered Users**
