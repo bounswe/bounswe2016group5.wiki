@@ -9,6 +9,7 @@
 * [Plan](https://github.com/bounswe/bounswe2016group5/blob/master/learning_platform.pod?raw=true)
 * [RAM](Responsibility-Assignment-Matrix)
 * [Communication Plan](Communication-Plan)
+* [Use Cases](https://github.com/bounswe/bounswe2016group5/wiki/Use-Cases)
 
 # Meeting Notes
 
