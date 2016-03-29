@@ -1,4 +1,4 @@
-## Use case 1
+## Use case 1    
 ### Registration
 
 **Actor(s)**: Unregistered users
@@ -23,6 +23,7 @@ none
 * The unregistered user becomes a registered user.
 * User shall be able to log in to the system.
 
+## Use case 2    
 ### View Topics
 
 **Actor(s)** : Unregistered Users,Registered Users
@@ -42,6 +43,7 @@ none
 * The system shall open the topic's page.
 * If user is unregistered, the system doesn't allow to write topics,view course resources and quizes
 
+## Use case 3    
 ### Search
 
 **Actor(s)** : Unregistered Users,Registered Users
