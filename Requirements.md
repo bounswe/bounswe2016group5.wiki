@@ -79,7 +79,8 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
     * 2.4.2 System shall be backed up every day.
   * **2.5 Security**
     * 2.5.1 System shall allow user password with min. 8 max. 16 characters.(?)
-    * 2.5.2 System shall guarantee the personal data protection by using a hashing algorithm.
+    * 2.5.2 System shall obligate user password to contain at least one number.(?)
+    * 2.5.3 System shall guarantee the personal data protection by using a hashing algorithm.
   * **2.6 Portability**
     * 2.6.1 System shall be able to work on the following web browsers:
       * Google Chrome - Versions later than or equal to 41.0.2272.101
