@@ -1,6 +1,3 @@
-## Use Case Diagram    
-![](https://raw.githubusercontent.com/bounswe/bounswe2016group5/master/Standard.jpg)
-
 ## Use case 1    
 ### Registration
 
@@ -139,3 +136,90 @@ none
 
 * If viewed user doesn’t allow unregistered users to view his/her profile page, then unregistered users can’t enter to the profile page.
 * If viewer user had been blocked by the viewed, then system doesn’t allow viewer user to view the page.
+
+## Use Cases 8
+### Create a topic 
+
+**Actor** :  Registered Users
+
+**Goal** : To add a new topic to platform.
+
+**Preconditions** : 
+* User shall login to system.
+
+**Steps** :
+
+1. User will click on the topic create button on the home page.
+2. User will add a header to topic.
+3. User will add a description.
+4. User will add at least one semantic tag.
+
+**Post-conditions** :
+
+* System will keep the topic information.
+* System will give priority to topic owner to edit topic description, ban unappropriate comments.
+
+## Use Cases 9
+### Follow a user
+
+**Actor** :  Registered Users
+
+**Action** : To add a following relation. 
+
+**Preconditions** : 
+* User shall log into system. 
+
+**Steps** :
+
+1. User will view the profile page of the related user.
+2. User will click the follow button.
+
+**Post-conditions** :
+
+* System will check if the user is banned by the user who will be followed.
+* System will keep this relation. 
+* System will notify the user who will be followed.
+
+## Use Cases 10
+### Report a topic
+
+**Actor** :  Registered Users
+
+**Action** :  To inform the moderation about the unappropriate contents of the topic.
+
+**Preconditions** : 
+* User shall log into system.
+
+**Steps** :
+
+1. User will click on the report button next to the topic name.
+2. User will explain that why s/he reports the topic. 
+
+**Post-conditions** :
+
+* System will notify the moderation about the report.
+* System will keep the report. 
+
+## Use Cases 11
+### Send a message to a user
+
+**Actor** :  Registered Users
+
+**Action** : To provide communication for registered users.
+
+**Preconditions** : 
+* Users shall log into system.
+
+**Steps** :
+
+1. User will view the user profile who will get a message.
+2. User will click the “send a message” button.
+3. User will type at least one at most 10000 character. 
+4. User will click to send button.
+
+**Post-conditions** :
+
+* System will check if the user is banned by the user who will get the message.
+* System will send the message to other user.
+* System will notify the user when s/he get the message.
+
