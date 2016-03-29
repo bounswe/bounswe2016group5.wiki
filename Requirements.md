@@ -66,25 +66,25 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
 ##2. Non-Functional Requirements
   * **2.1 Language**
-    * 2.1.1 System shall have English and Turkish user interfaces.
-    * 2.1.2 System shall ask to users first the language(Turkish/English).
+    * 2.1.1 System shall have English user interface.
   * **2.2 Supportability and Maintainability**
     * 2.2.1 System shall have a modular desing to integrate new features easily.
-    * 2.2.2 System shall support old versions for 2(?) years.
-    * 2.2.3 Clients shall be able to get wind of updates of the system in one week on Google Play Store.
   * **2.3 Usability**
     * 2.3.1 System shall provide a user manual for clients, so any literate person shall be able to use the website. 
   * **2.4 Reliability**
     * 2.4.1 System should fix the crash problem at 8 hours maximum.
     * 2.4.2 System shall be backed up every day.
   * **2.5 Security**
-    * 2.5.1 System shall allow user password with min. 8 max. 16 characters.(?)
-    * 2.5.2 System shall obligate user password to contain at least one number.(?)
+    * 2.5.1 System shall allow user password with min. 8 max. 16 characters.
+    * 2.5.2 System shall obligate user password to contain at least one number.
     * 2.5.3 System shall guarantee the personal data protection by using a hashing algorithm.
   * **2.6 Portability**
     * 2.6.1 System shall be able to work on the following web browsers:
+      * Microsoft Edge - Versions later than or equal to 25.10586.0.0
       * Google Chrome - Versions later than or equal to 41.0.2272.101
       * Mozilla Firefox - Versions later than or equal to 36.0.4
+      * Safari - Versions later than or equal 9.0.3
+
     * 2.6.2 System  shall have an Android client that should work on the versions later than or equal to 4.0
      
 ![](http://www.zeiss.com/content/microscopy/international/website/en_de/desktop/service-support/glossary/jcr%3Acontent/stagepar/stage/slide/stageimage/image.img.jpg/1391094697983.jpg/glossary-stage.jpg)
