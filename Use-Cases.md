@@ -1,5 +1,5 @@
 ## Use Case Diagram    
-![](https://raw.githubusercontent.com/bounswe/bounswe2016group5/master/Standard.jpg)    
+![](https://raw.githubusercontent.com/bounswe/bounswe2016group5/master/images/Standard.jpg)    
 ## Use case 1    
 ### Registration
 
