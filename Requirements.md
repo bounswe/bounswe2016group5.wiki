@@ -56,8 +56,8 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.4.1 The reasons for reporting a content includes Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, child abuse, Spam or misleading, Infringes rights.
         * 1.2.1.4.2 An admin shall delete a topic which has reported and includes reported issues.
       * **1.2.1.5 Edit Requirements**
-        *1.2.1.10.1 Users shall can edit comments, in which case comment gets label "edited - (date)".
-        *1.2.1.10.2 Admin shall can edit description, in which case it gets label "edited - (date)".
+        *1.2.1.5.1 Users shall can edit comments, in which case comment gets label "edited - (date)".
+        *1.2.1.5.2 Admin shall can edit description, in which case it gets label "edited - (date)".
       * **1.2.1.6 Privilege Requirements** 
         * 1.2.1.6.0 When a registered user opens a topic system gives this user privileges.
         * 1.2.1.6.1 The privileges shall only valid for this opened topic.
