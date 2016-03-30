@@ -14,7 +14,7 @@
 #Minutes of the Meeting
   General Schema of the design diagrams was discussed.
 
-  Use Cases and diagram eas created.
+  Use Cases and diagram were created.
 
   Informed other members of the group about the progress.
 
