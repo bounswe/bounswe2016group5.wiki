@@ -1,3 +1,5 @@
+## Use Case Diagram    
+![](https://raw.githubusercontent.com/bounswe/bounswe2016group5/master/Standard.jpg)    
 ## Use case 1    
 ### Registration
 
@@ -222,4 +224,3 @@ none
 * System will check if the user is banned by the user who will get the message.
 * System will send the message to other user.
 * System will notify the user when s/he get the message.
-
