@@ -7,6 +7,9 @@
   * Atakan Güney
   * Burak Suyunu
   * Sevda Çopur
+  * Buğra Çil
+  * Kerim Gökarslan
+  * Umut M. Dabager
   
 
 #Before Meeting
