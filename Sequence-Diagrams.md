@@ -1,1 +1,1 @@
-<div style="width: 960px; height: 720px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:960px; height:720px" src="https://www.lucidchart.com/documents/embeddedchart/b923972e-89b7-40a0-a4a8-d236565a075c" id="1bE8tl8o1Vek"></iframe></div>
+[[https://github.com/bounswe/bounswe2016group5/blob/master/images/Sequence%20Diagram%20-%20Create%20New%20Topic.png|alt=Sequence]]
