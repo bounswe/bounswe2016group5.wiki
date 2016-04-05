@@ -12,6 +12,7 @@
 * [Use Cases](https://github.com/bounswe/bounswe2016group5/wiki/Use-Cases)
 * [Class Diagram](https://raw.githubusercontent.com/bounswe/bounswe2016group5/master/images/Class%20diagram.jpeg)
 * [Sequence Diagrams](Sequence-Diagrams)
+* [Activity Diagrams](https://github.com/bounswe/bounswe2016group5/wiki/Activity-Diagrams)
 
 # Meeting Notes
 
