@@ -1,0 +1,1 @@
+Activity diagram for unregistered users:
