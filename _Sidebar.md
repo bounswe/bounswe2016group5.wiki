@@ -15,6 +15,7 @@
 * [Activity Diagrams](https://github.com/bounswe/bounswe2016group5/wiki/Activity-Diagrams)
 * [Mobile Mock-ups] (https://github.com/bounswe/bounswe2016group5/wiki/Mobile-Mock-ups)
 * [Web Mock-ups] (https://github.com/bounswe/bounswe2016group5/wiki/Web-Mock-ups)
+* [Setup Guide For Development Environments] (https://github.com/bounswe/bounswe2016group5/wiki/Setup-Guide-For-Development-Environments)
 
 # Meeting Notes
 
