@@ -16,6 +16,7 @@
 * [Mobile Mock-ups] (https://github.com/bounswe/bounswe2016group5/wiki/Mobile-Mock-ups)
 * [Web Mock-ups] (https://github.com/bounswe/bounswe2016group5/wiki/Web-Mock-ups)
 * [Setup Guide For Development Environments] (https://github.com/bounswe/bounswe2016group5/wiki/Setup-Guide-For-Development-Environments)
+* [Test Cases](https://docs.google.com/spreadsheets/d/1eO-JXGhdhkuET-ELNswIEvk33bY9BML7Jc_8Gam-oL4/edit?usp=sharing)
 
 # Meeting Notes
 
