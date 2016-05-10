@@ -18,6 +18,7 @@
 * [Setup Guide For Development Environments] (https://github.com/bounswe/bounswe2016group5/wiki/Setup-Guide-For-Development-Environments)
 * [Test Cases](https://docs.google.com/spreadsheets/d/17_JDvX7WhxRXAYmnl69BhXH02nCzyQEJ3hEU17Vg7EY/edit?usp=sharing)
 * [Test Project (just main page and our personal pages)](http://ec2-54-186-82-41.us-west-2.compute.amazonaws.com:8080/TestWebProject/)
+* [Assignment6 Pages](https://github.com/bounswe/bounswe2016group5/wiki/Assignment6-Pages)
 
 # Meeting Notes
 
