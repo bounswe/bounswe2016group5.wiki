@@ -29,6 +29,7 @@
 * [Meeting-4-(16.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(16.03.2016))
 * [Customer-Meeting-1-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Customer-Meeting-1-(29.03.2016))
 * [Meeting-5-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-5-(29.03.2016))
+* [Meeting-6-(26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-6)
 
 # Group Members
 
