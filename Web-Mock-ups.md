@@ -20,11 +20,11 @@
 
 ### User Topic Screen
 
-![](http://i66.tinypic.com/13ynk35.png)
+![](http://i66.tinypic.com/5mms7c.png)
 
 ### Notifications Example
 
-![](http://i66.tinypic.com/2u7n1og.png)
+![](http://i65.tinypic.com/i3cm1e.png)
 
 ### Search
 
