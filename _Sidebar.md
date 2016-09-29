@@ -40,6 +40,7 @@
 * [Sevda Çopur](https://github.com/bounswe/bounswe2016group5/wiki/Sevda-%C3%87opur)
 * [Umut M. Dabager](https://github.com/bounswe/bounswe2016group5/wiki/Umut-M.-Dabager)
 * [Özer Biber](https://github.com/bounswe/bounswe2016group5/wiki/%C3%96zer-Biber)
+* [Ahmet Enes Bayraktar](https://github.com/bounswe/bounswe2016group5/wiki/Ahmet-Enes-Bayraktar)
 * [Şeyma Ertem](https://github.com/bounswe/bounswe2016group5/wiki/Seyma-Ertem)
 
 # Documentation
