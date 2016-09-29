@@ -77,9 +77,10 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
 
       * **1.2.1.9 Notification Requirements**
-        * 1.2.1.9.1 Notifications shall pop when admin marks a comment as "instructive", when admin leaves a comment as "instructive" or when admin uploads a quiz or material.
+        * 1.2.1.9.1 Notifications shall pop to the user when topic owner marks his/her comment as "instructive", when topic owner leaves a comment or uploads a quiz or material on the following topic.
         * 1.2.1.9.2 Notifications shall be displayed in homepage in a dropdown list.
-        * 1.2.1.9.3 Notifications shall pop when user is mentioned in a post, this should be turned off from settings.
+        * 1.2.1.9.3 Notifications shall pop to the user when his/her following users post a new topic.
+        * 1.2.1.9.4 Notifications should pop when user is mentioned in a post, this should be turned off from settings.
 
       * **1.2.1.10 Report Requirements** 
         * 1.2.1.10.1 A registered user may report a topic by selecting one of the reasons.
