@@ -76,7 +76,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
         * 1.2.1.7.3 Quizzes shall be located in quiz tab page.
 
-      * **1.2.1.8 Materials' Requirements**
+      * **1.2.1.8 Materials Requirements**
         * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
         * 1.2.1.8.2 Materials shall be added by only topic owner.
         * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
