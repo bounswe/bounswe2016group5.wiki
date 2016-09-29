@@ -40,13 +40,17 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.1.3 Topics should be decided if it will be a question type or a instruction type. Although there is no change in requirements between them, topic mark is changed, which aims to tell users concept of topic.
 
       * **1.2.1.2 Topic Home Page Requirements**
-      
+        * 1.2.1.2.1 Topic page shall display the topic's header, body, topic image, owner name and image.
+        * 1.2.1.2.2 Home page shall include different 3 different tab pages which are comments, materials and quizzes.
+        * 1.2.1.2.3 Home page shall include "Report Topic" button.
 
       * **1.2.1.3 Comment Requirements**
         * 1.2.1.3.1 Comments shall have at least 1 at most 10000 characters.
         * 1.2.1.3.2 Comments which have quotations shall include reference of that quotation.
         * 1.2.1.3.3 Users shall be able to tag another users in comments.
         * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by topic owner, in that case those comments get highlighted with colors.
+        * 1.2.1.3.5 Comments shall be located in Comments tab page.
+
       * **1.2.1.4 Rating Requirements**
          * 1.2.1.4.1 Rating system shall have only up-vote and down-vote choices.
          * 1.2.1.4.2 Each registered user shall be able to rate a topic at most once.
@@ -70,11 +74,13 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.7.1 Topic owner shall be able to prepare quizzes related to his/her topic.
         * 1.2.1.7.2 Quizzes shall have at least 3 question at most 20 questions.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
+        * 1.2.1.7.3 Quizzes shall be located in quiz tab page.
 
-      * **1.2.1.8 Resource Materials' Requirements**
+      * **1.2.1.8 Materials' Requirements**
         * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
         * 1.2.1.8.2 Materials shall be added by only topic owner.
         * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
+        * 1.2.1.8.4 Materials shall be located in materials tab page.
 
       * **1.2.1.9 Notification Requirements**
         * 1.2.1.9.1 Notifications shall pop to the user when topic owner marks his/her comment as "instructive", when topic owner leaves a comment or uploads a quiz or material on the following topic.
@@ -148,11 +154,11 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
 
  * **Interface:** The visual part of website or application where user can interact with application.  
 
- * **Topic:** A text based content which has a header and a body. A Topic can contain comment section, resource section(can include multimedia and documents) and quiz section.
+ * **Topic:** A text based content which has a header and a body. A Topic can contain comments section, materials section(can include multimedia and documents) and quiz section.
 
  * **Topic Owner:**  A registered user who opens a topic. Basically, instructor.
 
- * **Comment:** A text based content just a body. Comments can include multimedia reference from Topic's own resource section. 
+ * **Comment:** A text based content just a body. Comments can include multimedia reference from Topic's own material section. 
 
 
 ***
