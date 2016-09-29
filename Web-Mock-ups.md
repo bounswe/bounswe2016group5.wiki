@@ -4,7 +4,7 @@
 
 ### Registered/Logged In Homepage
 
-![](http://imgur.com/pOEnFN1.jpg?1)
+![](http://imgur.com/a/pla0V)
 
 ### User Profile Page
 
