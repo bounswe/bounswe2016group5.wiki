@@ -68,13 +68,13 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.7.2 Quizes shall have at least 3 question at most 20 questions.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
       * **1.2.1.8 Resource Materials' Requirements**
-        *1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
-        *1.2.1.8.2 Materials shall be added by only admin.
-        *1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
+        * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
+        * 1.2.1.8.2 Materials shall be added by only admin.
+        * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
       * **1.2.1.9 Notification Requirements**
-        *1.2.1.9.1 Notifications shall pop when admin marks a comment as "instructive", when admin leaves a comment as "instructive" or when admin uploads a quiz or material.
-        *1.2.1.9.2 Notifications shall be displayed in homepage in a dropdown list.
-        *1.2.1.9.3 Notifications shall pop when user is mentioned in a post, this should be turned off from settings.
+        * 1.2.1.9.1 Notifications shall pop when admin marks a comment as "instructive", when admin leaves a comment as "instructive" or when admin uploads a quiz or material.
+        * 1.2.1.9.2 Notifications shall be displayed in homepage in a dropdown list.
+        * 1.2.1.9.3 Notifications shall pop when user is mentioned in a post, this should be turned off from settings.
 
     * **1.2.2 Search Requirements**
       * 1.2.2.1 Search system shall have options to search within topic headers, usernames and tags.
