@@ -16,7 +16,7 @@
 
 ### Admin Topic Screen
 
-![](http://i66.tinypic.com/xndhrm.png)
+![](http://i66.tinypic.com/nbugox.png)
 
 ### User Topic Screen
 
