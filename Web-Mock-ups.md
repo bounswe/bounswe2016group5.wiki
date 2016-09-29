@@ -4,7 +4,7 @@
 
 ### Registered/Logged In Homepage
 
-![](blob:http://imgur.com/852d8477-07ff-4775-8fb7-6cbf4219af27)
+![](http://i64.tinypic.com/sdpcfd.jpg)
 
 ### User Profile Page
 
