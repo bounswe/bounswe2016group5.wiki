@@ -9,7 +9,7 @@ The aim of this document is explaining the requirements of ‘An exploratory lea
  
 Glossary part consists of keywords that are used very much in ‘Requirements’ part and their explanations.  This section is totally for giving prior knowledge about our project.
 
-Requierements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. _There are four subtopics in this part: User Requirements, Topic Requirements, Search Requirements and Dashboard Requirements_. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
+Requirements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. _There are four subtopics in this part: User Requirements, Topic Requirements, Search Requirements and Dashboard Requirements_. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
 
 ![](http://agafonovslava.com/image.axd?picture=%2F2013%2F11%2Frequirements.jpg)
 
@@ -23,7 +23,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.1.1.2 Unregistered users shall be able to only view topics and all comments except topic materials.
       * 1.1.1.3 Unregistered users shall be able to view user profiles if user allows.
     * **1.1.2 Registered Users**
-      * 1.1.2.1 Registered users shall login to the system via their registered email adress/username and password.
+      * 1.1.2.1 Registered users shall login to the system via their registered email address/username and password.
       *	1.1.2.2 Registered users shall have a profile page.
       *	1.1.2.3 Registered users shall be able to edit their profile page.
       *	1.1.2.5 Registered users shall be able to reset their password.
@@ -46,9 +46,9 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.3.1 Comments shall have at least 1 at most 10000 characters.
         * 1.2.1.3.2 Comments which have quotations shall include reference of that quotation.
         * 1.2.1.3.3 Users shall be able to tag another users in comments.
-        * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by admin, in that case those comments get highlighted with colours.
+        * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by topic owner, in that case those comments get highlighted with colors.
       * **1.2.1.4 Rating Requirements**
-         * 1.2.1.4.1 Rating system shall have only upvote and downvote choices.
+         * 1.2.1.4.1 Rating system shall have only up-vote and down-vote choices.
          * 1.2.1.4.2 Each registered user shall be able to rate a topic at most once.
          * 1.2.1.4.3.1 Topics which have negative rate, shall show itself with "-1" mark.
          * 1.2.1.4.3.1 Topics which have positive rate, shall show itself with net rate.
@@ -67,13 +67,13 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
         * 1.2.1.6.4 Topic owner shall be able to delete his/her topic.
 
       * **1.2.1.7 Quiz Requirements**
-        * 1.2.1.7.1 Topic owner shall be able to prepare quizes related to his/her topic.
-        * 1.2.1.7.2 Quizes shall have at least 3 question at most 20 questions.
+        * 1.2.1.7.1 Topic owner shall be able to prepare quizzes related to his/her topic.
+        * 1.2.1.7.2 Quizzes shall have at least 3 question at most 20 questions.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
 
       * **1.2.1.8 Resource Materials' Requirements**
         * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
-        * 1.2.1.8.2 Materials shall be added by only admin.
+        * 1.2.1.8.2 Materials shall be added by only topic owner.
         * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
 
       * **1.2.1.9 Notification Requirements**
@@ -104,7 +104,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **2.1 Language**
     * 2.1.1 System shall have English user interface.
   * **2.2 Supportability and Maintainability**
-    * 2.2.1 System shall have a modular desing to integrate new features easily.
+    * 2.2.1 System shall have a modular design to integrate new features easily.
   * **2.3 Usability**
     * 2.3.1 System shall provide a user manual for clients, so any literate person shall be able to use the website. 
   * **2.4 Reliability**
@@ -131,7 +131,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
  * **Unregistered User:** A person who can temporarily enter website and see limited things according to policies.
 
- * **Admin:** A person who responsible for managing   a computer or network , updating security settings, providing valuable help about  the problem etc. . Also, that person  has full access to the system because of  his/her responsibilties. Basically, instructor.
+ * **Admin:** A person who responsible for managing   a computer or network , updating security settings, providing valuable help about  the problem etc. . Also, that person  has full access to the system because of  his/her responsibilities. Basically, instructor.
 
  * **Profile:** A brief written description that provides information about that user. Also, some photos and sharings may include in profile.
 
@@ -151,7 +151,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
  * **Topic Owner:**  A registered user who opens a topic. Basically, instructor.
 
- * **Comment:** A text based content just jas a body. Comments can include multimedia reference from Topic's own resource section. 
+ * **Comment:** A text based content just a body. Comments can include multimedia reference from Topic's own resource section. 
 
 
 ***
