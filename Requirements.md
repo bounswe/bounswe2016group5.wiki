@@ -20,7 +20,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
     * **1.1.1 Unregistered Users**
       * 1.1.1.1 Unregistered users shall register to the system by filling registration form to become a registered user. 
         * 1.1.1.1.1 Registration form contains mandatory fields which are username, password, email address and non mandatory fields which are real name, occupation, location and time zone selection.
-      * 1.1.1.2 Unregistered users shall be able to only view topics and all comments except course materials.
+      * 1.1.1.2 Unregistered users shall be able to only view topics and all comments except topic materials.
       * 1.1.1.3 Unregistered users shall be able to view user profiles if user allows.
     * **1.1.2 Registered Users**
       * 1.1.2.1 Registered users shall login to the system via their registered email adress/username and password.
@@ -35,46 +35,56 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
   * **1.2 System Requirements**
     * **1.2.1 Topic Requirements**
       * **1.2.1.1 Starting Topic Requirements**
-        * 1.2.1.1.1 Topics shall have at least one semantic tag.
+        * 1.2.1.1.1 Topics shall have at least 1, at most 10 semantic tags.
         * 1.2.1.1.2 Topics shall have a header and body.
         * 1.2.1.1.3 Topics should be decided if it will be a question type or a instruction type. Although there is no change in requirements between them, topic mark is changed, which aims to tell users concept of topic.
-      * **1.2.1.2 Comment Requirements**
-        * 1.2.1.2.1 Comments shall have at least 1 at most 10000 characters.
-        * 1.2.1.2.2 Comments which have quotations shall include reference of that quotation.
-        * 1.2.1.2.3 Users shall be able to tag another users in comments.
-        * 1.2.1.2.4 Comments should be tagged as "instructive" or "helpful" by admin, in that case those comments get highlighted with colours.
-      * **1.2.1.3 Rating Requirements**
-        * 1.2.1.3.1 Rating system shall have only upvote and downvote choices.
-        * 1.2.1.3.2 Each registered user shall be able to rate a topic at most once.
-         * 1.2.1.3.3.1 Topics which have negative rate, shall show itself with "-1" mark.
-         * 1.2.1.3.3.1 Topics which have positive rate, shall show itself with net rate.
-        * 1.2.1.3.3 Users shall be able rate comments.
-         * 1.2.1.3.3.1 Comments which have negative rate, shall show itself with "-1" mark.
-         * 1.2.1.3.3.1 Comments which have positive rate, shall show itself with net rate.
-      * **1.2.1.4 Report Requirements** 
-        * 1.2.1.4.0 A registered user may report a topic by selecting one of the reasons.
-        * 1.2.1.4.1 The reasons for reporting a content includes Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, child abuse, Spam or misleading, Infringes rights.
-        * 1.2.1.4.2 An admin shall delete a topic which has reported and includes reported issues.
+
+      * **1.2.1.2 Topic Home Page Requirements**
+      
+
+      * **1.2.1.3 Comment Requirements**
+        * 1.2.1.3.1 Comments shall have at least 1 at most 10000 characters.
+        * 1.2.1.3.2 Comments which have quotations shall include reference of that quotation.
+        * 1.2.1.3.3 Users shall be able to tag another users in comments.
+        * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by admin, in that case those comments get highlighted with colours.
+      * **1.2.1.4 Rating Requirements**
+         * 1.2.1.4.1 Rating system shall have only upvote and downvote choices.
+         * 1.2.1.4.2 Each registered user shall be able to rate a topic at most once.
+         * 1.2.1.4.3.1 Topics which have negative rate, shall show itself with "-1" mark.
+         * 1.2.1.4.3.1 Topics which have positive rate, shall show itself with net rate.
+         * 1.2.1.4.3 Users shall be able rate comments.
+         * 1.2.1.4.3.1 Comments which have negative rate, shall show itself with "-1" mark.
+         * 1.2.1.4.3.1 Comments which have positive rate, shall show itself with net rate.
+
       * **1.2.1.5 Edit Requirements**
         * 1.2.1.5.1 Users shall be able to edit comments, in which case comment gets label "edited - (date)".
+
       * **1.2.1.6 Privilege Requirements** 
         * 1.2.1.6.0 When a registered user opens a topic system gives this user privileges.
         * 1.2.1.6.1 The privileges shall only valid for this opened topic.
         * 1.2.1.6.2 Topic owner should delete any comments on that topic.
         * 1.2.1.6.3 Topic owner shall be able to block any registered user to write comment a to his/her topic.
         * 1.2.1.6.4 Topic owner shall be able to delete his/her topic.
+
       * **1.2.1.7 Quiz Requirements**
         * 1.2.1.7.1 Topic owner shall be able to prepare quizes related to his/her topic.
         * 1.2.1.7.2 Quizes shall have at least 3 question at most 20 questions.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
+
       * **1.2.1.8 Resource Materials' Requirements**
         * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
         * 1.2.1.8.2 Materials shall be added by only admin.
         * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
+
       * **1.2.1.9 Notification Requirements**
         * 1.2.1.9.1 Notifications shall pop when admin marks a comment as "instructive", when admin leaves a comment as "instructive" or when admin uploads a quiz or material.
         * 1.2.1.9.2 Notifications shall be displayed in homepage in a dropdown list.
         * 1.2.1.9.3 Notifications shall pop when user is mentioned in a post, this should be turned off from settings.
+
+      * **1.2.1.10 Report Requirements** 
+        * 1.2.1.10.1 A registered user may report a topic by selecting one of the reasons.
+        * 1.2.1.10.2 The reasons for reporting a content includes Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, child abuse, Spam or misleading, Infringes rights.
+        * 1.2.1.10.3 An admin shall delete a topic which has reported and includes reported issues.
 
     * **1.2.2 Search Requirements**
       * 1.2.2.1 Search system shall have options to search within topic headers, usernames and tags.
