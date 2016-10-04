@@ -47,7 +47,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.3.1 Comments shall have at least 1 at most 10000 characters.
         * 1.2.1.3.2 Comments which have quotations shall include reference of that quotation.
         * 1.2.1.3.3 Users shall be able to tag another users in comments.
-        * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by topic owner, in that case those comments get highlighted with colors.
+        * 1.2.1.3.4 Comments should be tagged as "instructive" or "helpful" by topic owner, in that case these comments are displayed in a different way.
         * 1.2.1.3.5 Comments shall be located in Comments tab page.
 
       * **1.2.1.4 Rating Requirements**
