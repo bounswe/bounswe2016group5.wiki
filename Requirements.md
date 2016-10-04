@@ -27,7 +27,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       *	1.1.2.2 Registered users shall have a profile page.
       *	1.1.2.3 Registered users shall be able to edit their profile page.
       *	1.1.2.5 Registered users shall be able to reset their password.
-        * 1.1.2.5.1 System shall send the new password to the user's e-mail address.
+      * 1.1.2.5.1 System shall send the new password to the user's e-mail address.
       * 1.1.2.3	Registered users shall be able to open a topic.
       *	1.1.2.5 Registered users shall be able to follow other registered users' channels.
       *	1.1.2.5 Registered users shall be able to rate topics.
@@ -37,7 +37,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * **1.2.1.1 Starting Topic Requirements**
         * 1.2.1.1.1 Topics shall have at least 1, at most 10 semantic tags.
         * 1.2.1.1.2 Topics shall have a header and body.
-        * 1.2.1.1.3 Topics should be decided if it will be a question type or a instruction type. Although there is no change in requirements between them, topic mark is changed, which aims to tell users concept of topic.
+        * 1.2.1.1.3 Topics should be decided if it will be rhetoric type or instructive type. Although there is no change in requirements between them, topic mark as an image is changed, which aims to tell users concept of topic.
 
       * **1.2.1.2 Topic Home Page Requirements**
         * 1.2.1.2.1 Topic page shall display the topic's header, body, topic image, owner name and image.
