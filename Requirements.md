@@ -37,7 +37,6 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * **1.2.1.1 Starting Topic Requirements**
         * 1.2.1.1.1 Topics shall have at least 1, at most 10 semantic tags.
         * 1.2.1.1.2 Topics shall have a header and body.
-        * 1.2.1.1.3 Topics should be decided if it will be rhetoric type or instructive type. Although there is no change in requirements between them, topic mark as an image is changed, which aims to tell users concept of topic.
 
       * **1.2.1.2 Topic Home Page Requirements**
         * 1.2.1.2.1 Topic page shall display the topic's header, body, topic image, owner name and image.
