@@ -65,7 +65,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * **1.2.1.6 Privilege Requirements** 
         * 1.2.1.6.0 When a registered user opens a topic system gives this user privileges.
         * 1.2.1.6.1 The privileges shall only valid for this opened topic.
-        * 1.2.1.6.2 Topic owner should delete any comments on that topic.
+        * 1.2.1.6.2 Topic owner should delete any comments on that topic. (TO BE DECIDED)
         * 1.2.1.6.3 Topic owner shall be able to block any registered user to write comment a to his/her topic.
         * 1.2.1.6.4 Topic owner shall be able to delete his/her topic.
 
