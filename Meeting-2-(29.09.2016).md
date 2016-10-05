@@ -19,3 +19,9 @@
 ## Results: ##
 
   * We've talked about the project plan for the semester.
+  * Distribution of work: 
+  ** Kerim Gökarslan - Back-end
+
+
+
+
