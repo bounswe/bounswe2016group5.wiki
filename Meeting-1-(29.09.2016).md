@@ -1,0 +1,13 @@
+**Date:** 29.09.2016
+
+**Place:** Cmpe452 Lecture - A2
+
+**Participants:** Atakan Güney, Buğra Çil, Ozan Bulut, Öykü Yılmaz, Şahin Batmaz, Şeyma Ertem, Enes Bayraktar, Kerim Gökarslan
+
+## Meeting Objectives: ##
+
+  * Talking about project plan for the semester. 
+
+## Results: ##
+
+  * We've talked about the project plan for the semester.
