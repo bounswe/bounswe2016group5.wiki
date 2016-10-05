@@ -37,14 +37,19 @@
 * [Buğra Çil](https://github.com/bounswe/bounswe2016group5/wiki/Bu%C4%9Fra-%C3%87il)
 * [Burak Suyunu](https://github.com/bounswe/bounswe2016group5/wiki/Burak-Suyunu)
 * [Kerim Gökarslan](https://github.com/bounswe/bounswe2016group5/wiki/Kerim-G%C3%B6karslan)
-* [Sevda Çopur](https://github.com/bounswe/bounswe2016group5/wiki/Sevda-%C3%87opur)
-* [Umut M. Dabager](https://github.com/bounswe/bounswe2016group5/wiki/Umut-M.-Dabager)
-* [Özer Biber](https://github.com/bounswe/bounswe2016group5/wiki/%C3%96zer-Biber)
 * [Ahmet Enes Bayraktar](https://github.com/bounswe/bounswe2016group5/wiki/Ahmet-Enes-Bayraktar)
 * [Şeyma Ertem](https://github.com/bounswe/bounswe2016group5/wiki/Seyma-Ertem)
 * [Öykü Yılmaz](https://github.com/bounswe/bounswe2016group5/wiki/Oyku-Yilmaz)
 
+### Past Members
+
+* [Sevda Çopur](https://github.com/bounswe/bounswe2016group5/wiki/Sevda-%C3%87opur)
+* [Umut M. Dabager](https://github.com/bounswe/bounswe2016group5/wiki/Umut-M.-Dabager)
+* [Özer Biber](https://github.com/bounswe/bounswe2016group5/wiki/%C3%96zer-Biber)
+
 # Documentation
+
+### CmpE 352
 
 * [About Versioning System and Git](https://github.com/bounswe/bounswe2016group5/wiki/About-Versioning-System-and-Git)
 * [Issue System](https://github.com/bounswe/bounswe2016group5/wiki/Issue-Tracking-System)
@@ -56,3 +61,5 @@
 * [SDLC](Software-Development-Life-Cycle)
 * [Good & Bad Practices](https://github.com/bounswe/bounswe2016group5/wiki/Good-&-Bad-Practices)
 * [Peer Review for Group 1](Peer-Review-for-Group-1)
+
+### CmpE 451
