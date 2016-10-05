@@ -26,17 +26,17 @@
 # Meeting Notes
 
 ### CmpE 352 Meeting Notes
-* [Meeting-1-(15.02.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(15.02.2016))
-* [Meeting-2-(4.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-2-(4.03.2016))
-* [Meeting-3-(14.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-3-(14.03.2016))
-* [Meeting-4-(16.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(16.03.2016))
-* [Customer-Meeting-1-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Customer-Meeting-1-(29.03.2016))
-* [Meeting-5-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-5-(29.03.2016))
+* [Meeting 1 (15.02.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(15.02.2016))
+* [Meeting 2 (4.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-2-(4.03.2016))
+* [Meeting 3 (14.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-3-(14.03.2016))
+* [Meeting 4 (16.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(16.03.2016))
+* [Customer Meeting 1 (29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Customer-Meeting-1-(29.03.2016))
+* [Meeting 5 (29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-5-(29.03.2016))
 
 ### CmpE 451 Meeting Notes
-* [Meeting-1-(26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(26.09.2016))
-* [Meeting-2-(29.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(29.09.2016))
-* [Meeting-3-(04.10.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(04.10.2016))
+* [Meeting 1 (26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(26.09.2016))
+* [Meeting 2 (29.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(29.09.2016))
+* [Meeting 3 (04.10.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-3-(04.10.2016))
 
 # Group Members
 
