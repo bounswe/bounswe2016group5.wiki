@@ -14,11 +14,12 @@
 
 ## Meeting Objectives: ##
 
-  * Talking about project plan for the semester. 
+  * Meeting with the asisstant.
+  * Talking about project progress for the semester. 
 
 ## Results: ##
 
-  * We've talked about the project plan for the semester.
+  * We've talked about the project progress for the semester.
   * Distribution of work: 
 * Kerim Gökarslan > Back-end
 * Buğra Çil > Back-end
