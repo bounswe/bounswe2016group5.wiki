@@ -4,7 +4,7 @@
 
 ## Registered / Unregistered Home Screen
 
-![](http://hizliresim.com/oEaOJq.png)
+![](http://i.hizliresim.com/oEaOJq.png)
 
 ## Profile Page / Topic Read Screen
 
