@@ -1,4 +1,4 @@
-# Project
+# Project Planning
 
 * [Description](Project-Description)
 * [Themes/Features](Themes-Features)
@@ -20,16 +20,21 @@
 * [Test Project (just main page and our personal pages)](http://ec2-54-186-82-41.us-west-2.compute.amazonaws.com:8080/TestWebProject/)
 * [Assignment6 Pages](https://github.com/bounswe/bounswe2016group5/wiki/Assignment6-Pages)
 
+# Project Development
+* **_It Will Be Developed (soon)_**
+
 # Meeting Notes
 
-## CmpE 352 Meeting Notes
+### CmpE 352 Meeting Notes
 * [Meeting-1-(15.02.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(15.02.2016))
 * [Meeting-2-(4.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-2-(4.03.2016))
 * [Meeting-3-(14.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-3-(14.03.2016))
 * [Meeting-4-(16.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(16.03.2016))
 * [Customer-Meeting-1-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Customer-Meeting-1-(29.03.2016))
 * [Meeting-5-(29.03.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-5-(29.03.2016))
-* [Meeting-6-(26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-6)
+
+### CmpE 451 Meeting Notes
+* [Meeting-1-(26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(26.09.2016))
 
 # Group Members
 
