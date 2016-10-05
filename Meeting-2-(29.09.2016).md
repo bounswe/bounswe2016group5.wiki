@@ -2,7 +2,15 @@
 
 **Place:** Cmpe452 Lecture - A2
 
-**Participants:** Atakan Güney, Buğra Çil, Ozan Bulut, Öykü Yılmaz, Şahin Batmaz, Şeyma Ertem, Enes Bayraktar, Kerim Gökarslan
+**Participants:**
+  * Atakan Güney
+  * Buğra Çil
+  * Ozan Bulut
+  * Öykü Yılmaz
+  * Şahin Batmaz
+  * Şeyma Ertem
+  * Enes Bayraktar
+  * Kerim Gökarslan
 
 ## Meeting Objectives: ##
 
