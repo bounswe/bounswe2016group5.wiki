@@ -20,7 +20,11 @@
 
   * We've talked about the project plan for the semester.
   * Distribution of work: 
-* Kerim Gökarslan - Back-end
-* Buğra Çil - Back-end
+* Kerim Gökarslan > Back-end
+* Buğra Çil > Back-end
+* Ozan Bulut > Back-end
+*
+* Şeyma Ertem > Front-end
+
 
 
