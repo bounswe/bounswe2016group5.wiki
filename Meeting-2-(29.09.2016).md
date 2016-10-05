@@ -23,8 +23,12 @@
 * Kerim Gökarslan > Back-end
 * Buğra Çil > Back-end
 * Ozan Bulut > Back-end
-*
 * Şeyma Ertem > Front-end
+* Atakan Güney > Front-end
+* Enes Bayraktar > Front-end
+* Burak Suyunu > Mobile
+* Öykü Yılmaz > Mobile
+* Şahin Batmaz > Mobile
 
 
 
