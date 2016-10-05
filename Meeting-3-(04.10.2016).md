@@ -2,7 +2,14 @@
 
 **Place:** Lounge
 
-**Participants:** Ahmet Enes Bayraktar, Buğra Çil, Burak Suyunu, Ozan Bulut, Öykü Yılmaz, Şahin Batmaz, Şeyma Ertem
+**Participants:** 
+  * Ahmet Enes Bayraktar
+  * Buğra Çil
+  * Burak Suyunu
+  * Ozan Bulut
+  * Öykü Yılmaz
+  * Şahin Batmaz
+  * Şeyma Ertem
 
 ## Meeting Objectives: ##
 
