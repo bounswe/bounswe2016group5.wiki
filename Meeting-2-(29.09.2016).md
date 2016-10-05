@@ -19,7 +19,6 @@
 
 ## Results: ##
 
-  * We've talked about the project progress for the semester.
   * Distribution of work: 
 * Kerim Gökarslan > Back-end
 * Buğra Çil > Back-end
@@ -30,6 +29,8 @@
 * Burak Suyunu > Mobile
 * Öykü Yılmaz > Mobile
 * Şahin Batmaz > Mobile
-
-
+  * We've talked about the project progress for the semester.
+  * We've talked about presentations during the semester. There will be 3 or 4 of them.
+  * We've talked about requirements with the assistant.
+  * Mobile Mockup assignment is given to Buğra.
 
