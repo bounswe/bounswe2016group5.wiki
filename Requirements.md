@@ -90,12 +90,12 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * **1.2.1.10 Report Requirements** 
         * 1.2.1.10.1 A registered user may report a topic by selecting one of the reasons.
         * 1.2.1.10.2 The reasons for reporting a content includes Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, child abuse, Spam or misleading, Infringes rights.
-        * 1.2.1.10.3 An admin shall delete a topic which has reported and includes reported issues.
+        * 1.2.1.10.3 An admin shall be able to delete a topic which has reported and includes reported issues.
 
     * **1.2.2 Search Requirements**
       * 1.2.2.1 Search system shall have options to search within topic headers, usernames and tags.
-      * 1.2.2.2 Search system shall show searching results with respect to their ratings(%30), view count(%40) and date added(%30).
-      * 1.2.2.3 Search system shall show results upon user's choice; newest, oldest, high rated, top viewed.
+      * 1.2.2.2 Search system shall show searching results with respect to their ratings,semantic relation and date added.
+      * 1.2.2.3 Search system shall show results upon user's choice; newest, oldest, high rated.
       * 1.2.2.4 Search system shall use semantic tag tree in order to get relevant results.
 
     * **1.2.3 Messaging Requirements**
@@ -104,7 +104,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * 1.2.3.3 Any registered user shall be able to send message to any registered user.
 
     * **1.2.4 Recommendation Requirements**
-      * 1.2.4.1 Recommendations shall infer from users' followed topics' tags' channels' videos and other users' ,who follow same topic, followed topics' tags' channels' videos.
+      * 1.2.4.1 Recommendations shall infer from users' followed topics' tags' channels' and other users' ,who follow same topic, followed topics' tags' channels'.
 
 ##2. Non-Functional Requirements
   * **2.1 Language**
