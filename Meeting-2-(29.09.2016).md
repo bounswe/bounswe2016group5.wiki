@@ -30,7 +30,7 @@
 * Öykü Yılmaz > Mobile
 * Şahin Batmaz > Mobile
   * We've talked about the project progress for the semester.
-  * We've talked about presentations during the semester. There will be 3 or 4 of them. We will make 1 after the first milrstone.
+  * We've talked about presentations during the semester. There will be 3 or 4 of them. We will make 1 after the first milestone.
   * We've talked about requirements with the assistant.
   * Mobile Mockup assignment is given to Buğra.
   * We've talked about GitHub and Piazza access for those who do not have.
