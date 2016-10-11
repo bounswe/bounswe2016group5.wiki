@@ -16,3 +16,4 @@
 * [Şeyma Ertem](https://github.com/bounswe/bounswe2016group5/wiki/Seyma-Ertem)
 * [Öykü Yılmaz](https://github.com/bounswe/bounswe2016group5/wiki/Oyku-Yilmaz)
 * [Şahin Batmaz](https://github.com/bounswe/bounswe2016group5/wiki/Sahin-Batmaz)
+* [Ozan Bulut](https://github.com/bounswe/bounswe2016group5/wiki/Ozan-Bulut)
