@@ -37,7 +37,7 @@
 * [Meeting 1 (26.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-1-(26.09.2016))
 * [Meeting 2 (29.09.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-2-(29.09.2016))
 * [Meeting 3 (04.10.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-3-(04.10.2016))
-* [Meeting 3 (11.10.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(11.10.2016))
+* [Meeting 4 (11.10.2016)](https://github.com/bounswe/bounswe2016group5/wiki/Meeting-4-(11.10.2016))
 
 # Group Members
 
