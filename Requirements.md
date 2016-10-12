@@ -78,8 +78,9 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
       * **1.2.1.8 Materials Requirements**
         * 1.2.1.8.1 Materials shall be documents(.pdf, .doc, .ppt, .xls, .txt) or multimedia(embedded videos, images(.jpg, .jpeg, .png)
         * 1.2.1.8.2 Materials shall be added by only topic owner.
-        * 1.2.1.8.3 Materials shall be downloaded in order to open, there won't be built-in interface.
-        * 1.2.1.8.4 Materials shall be located in materials tab page.
+        * 1.2.1.8.3 Topic owners shall be able to edit and delete the materials.
+        * 1.2.1.8.4 Materials shall be downloaded in order to open, there won't be built-in interface.
+        * 1.2.1.8.5 Materials shall be located in materials tab page.
 
       * **1.2.1.9 Notification Requirements**
         * 1.2.1.9.1 Notifications shall pop to the user when topic owner marks his/her comment as "instructive", when topic owner leaves a comment or uploads a quiz or material on the following topic.
