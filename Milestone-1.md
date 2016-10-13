@@ -18,7 +18,7 @@
 
 ##Description of Deliverables
 
-+ slayt
++ [Customer Presentation](https://drive.google.com/open?id=0B5Z_LiYOYuMuQ29yelVlZThaNkE)
 
 ##Assesments
 
@@ -57,6 +57,5 @@ smaller parts in order, reader should understand a part before moving next part.
 
 + Preparing a demo that contains at least 50% of the final planned project.
 + For-end, back-end and mobile development at least 50%
-
 
 
