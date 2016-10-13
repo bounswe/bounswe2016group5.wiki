@@ -22,7 +22,7 @@
 
 # Milestones
 
-* Milestone-1
+* [Milestone-1](https://github.com/bounswe/bounswe2016group5/wiki/Milestone-1)
  
 # Project Development
 * **_It Will Be Developed (soon)_**
