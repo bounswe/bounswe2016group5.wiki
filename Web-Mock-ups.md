@@ -22,6 +22,10 @@
 
 ![](http://i66.tinypic.com/5mms7c.png)
 
+### Related Topic Screen
+
+![](http://i65.tinypic.com/34xhldd.jpg)
+
 ### Notifications Example
 
 ![](http://i65.tinypic.com/i3cm1e.png)
