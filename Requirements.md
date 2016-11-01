@@ -94,7 +94,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.10.2 The reasons for reporting a content includes Sexual content, Violent or repulsive content, Hateful or abusive content, Harmful dangerous acts, child abuse, Spam or misleading, Infringes rights.
         * 1.2.1.10.3 An admin shall be able to delete a topic which has reported and includes reported issues.
 
-      * **1.2.1.11 Relationship Requirements
+      * **1.2.1.11 Relationship Requirements**
         * 1.2.1.11.1 Each topic page shall have a related topic section. Topic owner shall be able to add topics which are related to the topic.
         * 1.2.1.11.2 Topic owner shall be able to distinguish some topics as suggested prerequisites.
 
