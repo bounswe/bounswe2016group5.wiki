@@ -3,6 +3,5 @@ First Plan:
 
 Second Plan: 
 
-![](http://i67.tinypic.com/2crnkgm.png)
-
-![](http://i64.tinypic.com/dg2u1f.png)
+[Chart](https://www.dropbox.com/s/63wakm2enlkhta8/chart.png?dl=0)
+[Plan](https://www.dropbox.com/s/4mmcik2olmnroqs/Plan.png?dl=0)
