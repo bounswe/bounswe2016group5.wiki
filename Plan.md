@@ -3,5 +3,6 @@ First Plan:
 
 Second Plan: 
 
-[Chart](https://www.dropbox.com/s/63wakm2enlkhta8/chart.png?dl=0)
-[Plan](https://www.dropbox.com/s/4mmcik2olmnroqs/Plan.png?dl=0)
+[Chart](https://www.dropbox.com/s/if7h0tiq7ugdb9t/chart.png?dl=0)
+
+[Plan](https://www.dropbox.com/s/85y8p4tw6db27gc/Plan.png?dl=0)
