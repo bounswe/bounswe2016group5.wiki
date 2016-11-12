@@ -73,7 +73,6 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
         * 1.2.1.7.1 Topic owner shall be able to prepare quizzes related to his/her topic.
         * 1.2.1.7.2 Quizzes shall have at least 3 question at most 20 questions.
           * 1.2.1.7.2.1 Questions shall have 2 formats as multiple choices with one correct answer or more correct answers.
-        * 1.2.1.7.3 Quizzes shall be located in quiz tab page.
         * 1.2.1.7.3 Users shall see their quiz results if they finished the quiz.
 
       * **1.2.1.8 Materials Requirements**
