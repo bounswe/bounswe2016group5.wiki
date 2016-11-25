@@ -45,16 +45,14 @@
 
 ###Alignment with Customer
 
-After the customer presentation, we decided to meet with instructor 
-about the understanding of project. There is request for building hierarchy 
-between topics. When user wants to teach something that contains 'n' 
-smaller parts in order, reader should understand a part before moving next part.
+After the customer presentation, we got satisfactory feedback about topic. There is a request for embedded playing video links of materials. We will absolutely implement this feature. We got feedback about presentation for not to lose attention of audience. The demo should be complete and making sense for a user. In addition to that, the data used in demo should be formal, interesting and should not demoralize. And lastly, questions will be handled as customer requests. Questions will be highlighted as well as their answers.
 
 ##Actions planned on our assesments
 
-+ (old)Meeting with costumer to solve understanding problem about building hierarchy between topics.
-+ (old)Finalizing the mockup updates.
-+ (old)Finishing back-end login/signup staff
++ Implementing embedded video play.
++ Being ready for setting up of the presentation
++ Being ready with a complete demo including what to write as input in topic creation
++ We will implement question functionality
 
 ##Next Milestone
 
@@ -67,7 +65,7 @@ smaller parts in order, reader should understand a part before moving next part.
 + For-end, back-end and mobile development at least 90%.
 + Minor updates/fixes on current implementation. 
 + Back-end : Updating models, implementing semantic search
-+ For-end  : Implementing search functionality, well looking UI design, 
-+ Android  : Implementing adding quiz, search functionality, well looking UI design, viewing profile, viewing followed topics, 
++ For-end  : Implementing search functionality, well looking UI design
++ Android  : Implementing adding quiz, search functionality, well looking UI design, viewing profile, viewing followed topics
 
 
