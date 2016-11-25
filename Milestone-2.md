@@ -15,12 +15,12 @@
 + Back-end : Writing API for login, signup, recent topics, topics of a user, model of a topic, model of a user
 + Front-end : Implementing web user interface to view home page, create topic and view topic as described in mockups
 + Android : Implementing application to view home page, create topic and view topic as described in mockups
-+ Preparing presentation for customer -- Do we have??We have a scenario but what to write ??
++ ??  Preparing presentation for customer -- Do we have??We have a scenario but what to write ??
 + Distribution of works into group
 
 ##Description of Deliverables
 
-+ [Customer Presentation - Update ?? ]()
++ [Customer Presentation - ??  Update ?? ]()
 
 ##Assesments
 
@@ -28,19 +28,19 @@
 
 + Demo is prepared with Wolverine user scenario
 + Demo is done for both web and android
-+ Back-end implemented necessary API that are used in web and android and search API
++ Back-end implemented necessary API that are used in web and android and basic search API
 + Web and android satisfied login, signup, view home page, create topic, view topic functionalities on a scenario
 + Web and android satisfied adding comments and materials
-+ Web satisfied adding quiz functionality 
++ Web satisfied profile page, followed topics page and adding quiz functionality 
 + Distribution of works into group is done in for-end, back-end and android subgroups
-+ Presentation for customer is done - do we have ??
++ ?? Presentation for customer is done - do we have ??
 
 ###Tools and Technologies
 
 + Database : mySQL
 + Back-end : java,Eclipse IDE
 + For-end  : java,Eclipse IDE
-+ Server   : Amazon ???
++ ?? Server   : Amazon ???
 + Android  : Android Studio, GenyMotion(Emulator)
 
 ###Alignment with Customer
@@ -52,9 +52,9 @@ smaller parts in order, reader should understand a part before moving next part.
 
 ##Actions planned on our assesments
 
-+ Meeting with costumer to solve understanding problem about building hierarchy between topics.
-+ Finalizing the mockup updates.
-+ Finishing back-end login/signup staff
++ (old)Meeting with costumer to solve understanding problem about building hierarchy between topics.
++ (old)Finalizing the mockup updates.
++ (old)Finishing back-end login/signup staff
 
 ##Next Milestone
 
@@ -63,7 +63,11 @@ smaller parts in order, reader should understand a part before moving next part.
 
 ###Objectives of Next Milestone
 
-+ Preparing a demo that contains at least 50% of the final planned project.
-+ For-end, back-end and mobile development at least 50%
++ Preparing a demo that contains at least 90% of the final planned project.
++ For-end, back-end and mobile development at least 90%.
++ Minor updates/fixes on current implementation. 
++ Back-end : Updating models, implementing semantic search
++ For-end  : Implementing search functionality, well looking UI design, 
++ Android  : Implementing adding quiz, search functionality, well looking UI design, viewing profile, viewing followed topics, 
 
 
