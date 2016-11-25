@@ -11,16 +11,18 @@
 
 ##Major Work
 
-+ Model implementation for user and topic
-+ Back-end : Writing API for login, signup, recent topics, topics of a user, model of a topic, model of a user
-+ Front-end : Implementing web user interface to view home page, create topic and view topic as described in mockups
-+ Android : Implementing application to view home page, create topic and view topic as described in mockups
-+ ??  Preparing presentation for customer -- Do we have??We have a scenario but what to write ??
-+ Distribution of works into group
++ Model implementation for user and topic.
++ Back-end : Writing API for login, signup, recent topics, topics of a user, model of a topic, model of a user.
++ Front-end : Implementing web user interface to view home page, create topic and view topic as described in mockups.
++ Android : Implementing application to view home page, create topic and view topic as described in mockups.
++ A scenario including major works pursued in Milestone-2 was presented to customer. Customer reactions was held by taking notes. For Milestone-3 those notes will be considered. 
++ Distribution of works into group.
 
-##Description of Deliverables
+##Description of Deliverables and Feedback
 
-+ [Customer Presentation - ??  Update ?? ]()
++ Since main mechanism of project is fully functional right now, presentation went fine and customer is satisfied.
++ Customer gave feedback about its concerns about how user can see its gradual improvement throughout a topic. Developers pushed this issue to next milestone.
++ Server, Backend, Frontend, Android App are deployed and presented.
 
 ##Assesments
 
@@ -33,19 +35,18 @@
 + Web and android satisfied adding comments and materials
 + Web satisfied profile page, followed topics page and adding quiz functionality 
 + Distribution of works into group is done in for-end, back-end and android subgroups
-+ ?? Presentation for customer is done - do we have ??
 
 ###Tools and Technologies
 
 + Database : mySQL
 + Back-end : java,Eclipse IDE
 + For-end  : java,Eclipse IDE
-+ ?? Server   : Amazon ???
++ Server   : Amazon
 + Android  : Android Studio, GenyMotion(Emulator)
 
 ###Alignment with Customer
 
-After the customer presentation, we got satisfactory feedback about topic. There is a request for embedded playing video links of materials. We will absolutely implement this feature. We got feedback about presentation for not to lose attention of audience. The demo should be complete and making sense for a user. In addition to that, the data used in demo should be formal, interesting and should not demoralize. And lastly, questions will be handled as customer requests. Questions will be highlighted as well as their answers.
+After the customer presentation, we got satisfactory feedback about topic. There is a request for embedded playing video links of materials. We will absolutely implement this feature. We got feedback about presentation for not to lose attention of audience and that we should use reliable means throughout project (imgur is blocked for example). Scenario was demonstrated to show, how our to-be-personas will use our system, yet inputs weren't prepared before so there was a loss of time during presentation. The demo should be complete and making sense for a user. In addition to that, the data used in demo should be formal, interesting and should not demoralize. And lastly, questions will be handled as customer requests. Questions will be highlighted as well as their answers.
 
 ##Actions planned on our assesments
 
@@ -64,7 +65,7 @@ After the customer presentation, we got satisfactory feedback about topic. There
 + Preparing a demo that contains at least 90% of the final planned project.
 + For-end, back-end and mobile development at least 90%.
 + Minor updates/fixes on current implementation. 
-+ Back-end : Updating models, implementing semantic search
++ Back-end : Updating models, implementing semantic search and semantic relation functionalities
 + For-end  : Implementing search functionality, well looking UI design
 + Android  : Implementing adding quiz, search functionality, well looking UI design, viewing profile, viewing followed topics
 
