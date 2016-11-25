@@ -15,8 +15,8 @@
 + Back-end : Writing API for login, signup, recent topics, topics of a user, model of a topic, model of a user
 + Front-end : Implementing web user interface to view home page, create topic and view topic as described in mockups
 + Android : Implementing application to view home page, create topic and view topic as described in mockups
-+ Preparing presentation for customer
-+ Distribution of works into groups
++ Preparing presentation for customer -- Do we have??We have a scenario but what to write ??
++ Distribution of works into group
 
 ##Description of Deliverables
 
@@ -26,16 +26,22 @@
 
 ###How well the objectives met
 
-+ Requirement updates are done
-+ We are working on mockup updates
-+ Distribution of works into groups is done
-+ Back-end login/signup staff is almost done
-+ Presentation for customer is done
++ Demo is prepared with Wolverine user scenario
++ Demo is done for both web and android
++ Back-end implemented necessary API that are used in web and android and search API
++ Web and android satisfied login, signup, view home page, create topic, view topic functionalities on a scenario
++ Web and android satisfied adding comments and materials
++ Web satisfied adding quiz functionality 
++ Distribution of works into group is done in for-end, back-end and android subgroups
++ Presentation for customer is done - do we have ??
 
 ###Tools and Technologies
 
-+ mySQL - database
-+ Back-end and for-end in java,Eclipse IDE
++ Database : mySQL
++ Back-end : java,Eclipse IDE
++ For-end  : java,Eclipse IDE
++ Server   : Amazon ???
++ Android  : Android Studio, GenyMotion(Emulator)
 
 ###Alignment with Customer
 
