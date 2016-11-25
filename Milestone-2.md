@@ -4,21 +4,23 @@
 
 ##Objectives
 
-+ Meeting with customer and finalize the project requirements and mockups before implementation
-+ Synchronizing the groups in team in terms of development environment setup
-+ Having a running back-end server
++ Preparing a demo that contains at least 50% of the final planned project.
++ For-end, back-end and mobile development at least 50%
++ Implementation of login, signup, view home page, create topic, view topic functionalities.
++ Implementation of adding comments, materials and quiz to a topic.
 
 ##Major Work
 
-+ Requirements and mockups updates
++ Model implementation for user and topic
++ Back-end : Writing API for login, signup, recent topics, topics of a user, model of a topic, model of a user
++ Front-end : Implementing web user interface to view home page, create topic and view topic as described in mockups
++ Android : Implementing application to view home page, create topic and view topic as described in mockups
 + Preparing presentation for customer
 + Distribution of works into groups
-+ Development environment setups
-+ Back-end login/signup staff
 
 ##Description of Deliverables
 
-+ [Customer Presentation](https://drive.google.com/open?id=0B5Z_LiYOYuMuQ29yelVlZThaNkE)
++ [Customer Presentation - Update ?? ]()
 
 ##Assesments
 
