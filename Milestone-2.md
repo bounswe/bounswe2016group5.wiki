@@ -5,7 +5,7 @@
 ##Objectives
 
 + Preparing a demo that contains at least 50% of the final planned project.
-+ For-end, back-end and mobile development at least 50%
++ Front-end, back-end and mobile development at least 50%
 + Implementation of login, signup, view home page, create topic, view topic functionalities.
 + Implementation of adding comments, materials and quiz to a topic.
 
@@ -34,26 +34,26 @@
 + Web and android satisfied login, signup, view home page, create topic, view topic functionalities on a scenario
 + Web and android satisfied adding comments and materials
 + Web satisfied profile page, followed topics page and adding quiz functionality 
-+ Distribution of works into group is done in for-end, back-end and android subgroups
++ Distribution of works into group is done in front-end, back-end and android subgroups
 
 ###Tools and Technologies
 
 + Database : mySQL
 + Back-end : java,Eclipse IDE
-+ For-end  : java,Eclipse IDE
++ Front-end  : java,Eclipse IDE
 + Server   : Amazon
 + Android  : Android Studio, GenyMotion(Emulator)
 
 ###Alignment with Customer
 
-After the customer presentation, we got satisfactory feedback about topic. There is a request for embedded playing video links of materials. We will absolutely implement this feature. We got feedback about presentation for not to lose attention of audience and that we should use reliable means throughout project (imgur is blocked for example). Scenario was demonstrated to show, how our to-be-personas will use our system, yet inputs weren't prepared before so there was a loss of time during presentation. The demo should be complete and making sense for a user. In addition to that, the data used in demo should be formal, interesting and should not demoralize. And lastly, questions will be handled as customer requests. Questions will be highlighted as well as their answers.
+After the customer presentation, we got satisfactory feedback about topic. There is a request for embedded playing video links of materials. We will absolutely implement this feature. We got feedback about presentation for not to lose attention of audience and that we should use reliable means throughout project (imgur is blocked for example). Scenario was demonstrated to show, how our to-be-personas will use our system, yet inputs weren't prepared before so there was a loss of time during presentation. The demo should be complete and making sense for a user. In addition to that, the data used in demo should be formal, interesting and should not demoralize. Also as customer suggested, a subscriber of a topic should be able to follow his/her progress via quizes and related topics. And lastly, questions will be handled as customer requests. Questions will be highlighted as well as their answers.
 
 ##Actions planned on our assesments
 
 + Implementing embedded video play.
 + Being ready for setting up of the presentation
 + Being ready with a complete demo including what to write as input in topic creation
-+ We will implement question functionality
++ We will implement question and progress functionalities.
 
 ##Next Milestone
 
@@ -63,10 +63,10 @@ After the customer presentation, we got satisfactory feedback about topic. There
 ###Objectives of Next Milestone
 
 + Preparing a demo that contains at least 90% of the final planned project.
-+ For-end, back-end and mobile development at least 90%.
++ Front-end, back-end and mobile development at least 90%.
 + Minor updates/fixes on current implementation. 
 + Back-end : Updating models, implementing semantic search and semantic relation functionalities
-+ For-end  : Implementing search functionality, well looking UI design
++ Front-end  : Implementing search functionality, well looking UI design
 + Android  : Implementing adding quiz, search functionality, well looking UI design, viewing profile, viewing followed topics
 
 
