@@ -24,6 +24,7 @@
 
 * [Milestone-1](https://github.com/bounswe/bounswe2016group5/wiki/Milestone-1)
 * [Milestone-2](https://github.com/bounswe/bounswe2016group5/wiki/Milestone-2)
+* [Final-Milestone](https://github.com/bounswe/bounswe2016group5/wiki/Final-Milestone)
  
 # Project Development
 * **_It Will Be Developed (soon)_**
