@@ -1,8 +1,9 @@
-User Manual
-USER
+# User Manual
+## USER
 A user of the system can be either registered or unregistered. 
 Registered users can create topics and channels, comment on topics, subscribe to topics and channels, and take quizzes of subscribed topics.
 Unregistered users can view topics and the comments, and search topics in the system.
+
 TOPIC
 Topics are created by registered users. A topic has header, image, body, channel, comments, materials and quizzes.
 Users can subscribe to topics, which allows them to see the materials and quizzes of topics.
