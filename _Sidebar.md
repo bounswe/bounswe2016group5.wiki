@@ -27,7 +27,7 @@
 * [Final-Milestone](https://github.com/bounswe/bounswe2016group5/wiki/Final-Milestone)
  
 # Project Development
-* **_It Will Be Developed (soon)_**
+* [User Manual](User Manual)
 
 # Meeting Notes
 
