@@ -5,7 +5,7 @@
 
 * Project description is [here](https://github.com/bounswe/bounswe2016group5/wiki/Project-Description).
 
-* Project web page (not finished yet): [link](http://digest.us-east-1.elasticbeanstalk.com/digest.frontend/).
+* Project web page: [link](http://digest.us-east-1.elasticbeanstalk.com/digest.frontend/MainServlet).
 
 # Group Members
 
